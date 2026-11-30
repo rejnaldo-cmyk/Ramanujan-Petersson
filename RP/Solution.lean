@@ -8,7 +8,9 @@ theorem scalarBound : RP.Challenge.ScalarBound := by
   intro a d ha hd
   calc
     ‖a + d * a⁻¹‖ ≤ ‖a‖ + ‖d * a⁻¹‖ := norm_add_le _ _
-    _ = 2 := by rw [norm_mul, norm_inv, ha, hd] <;> norm_num
+    _ = 2 := by
+      rw [norm_mul, norm_inv, ha, hd]
+      norm_num
 
 theorem eigenvalueCancellation : RP.Challenge.EigenvalueCancellation := by
   intro x b t ht h
