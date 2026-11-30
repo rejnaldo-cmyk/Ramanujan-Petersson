@@ -3,10 +3,11 @@
   "upload_type": "software",
   "creators": [
     {
-      "name": "rejnaldo-cmyk"
+      "name": "Narkaj, Rejnaldo",
+      "affiliation": "Independent Researcher"
     }
   ],
-  "description": "<p>Companion research materials for an operator-theoretic deduction of the classical Ramanujan–Petersson bound for holomorphic cusp forms. Includes manuscript sources and, in the intended stable software release, scoped Lean 4 verification materials. The full arithmetic theorem is not claimed as formally verified.</p><p>Provisional metadata: confirm the bibliographic author name and reuse license before release. The mathematical preprint should receive its own record.</p>",
+  "description": "<p>Companion research materials for an operator-theoretic deduction of the classical Ramanujan–Petersson bound for holomorphic cusp forms. The full arithmetic theorem is not claimed as formally verified.</p><p>Software archival metadata only. The software license remains undecided: do not trigger a GitHub release or Zenodo software deposit until the license, verification scope, and release contents are approved. The manuscript v4.1 is separately licensed CC BY 4.0 and should receive its own preprint record.</p>",
   "keywords": [
     "Ramanujan–Petersson",
     "holomorphic cusp forms",

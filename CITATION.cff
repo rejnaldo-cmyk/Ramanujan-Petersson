@@ -1,10 +1,11 @@
-# PROVISIONAL METADATA — confirm the author name before merging or releasing.
 cff-version: 1.2.0
-message: "Please cite the manuscript. Author metadata is provisional pending confirmation."
+message: "Please cite the mathematical manuscript using the preferred citation."
 title: "Ramanujan–Petersson: companion research repository and Lean 4 verification"
 type: software
 authors:
-  - name: "rejnaldo-cmyk"
+  - family-names: "Narkaj"
+    given-names: "Rejnaldo"
+    affiliation: "Independent Researcher"
 repository-code: "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson"
 url: "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson"
 keywords:
@@ -21,7 +22,9 @@ preferred-citation:
   type: unpublished
   title: "The Ramanujan–Petersson Bound for Holomorphic Cusp Forms: Positive bilateral energies, finite certificates and separation-free spectral amplification"
   authors:
-    - name: "rejnaldo-cmyk"
+    - family-names: "Narkaj"
+      given-names: "Rejnaldo"
+      affiliation: "Independent Researcher"
   year: 2026
-  version: "4"
-  url: "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/blob/1aa18b8d87c36d7b6bf0e52486bb9e30218ccd19/Ramanujan_Petersson_2026-11-29_v4.pdf"
+  version: "4.1"
+  url: "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/tree/publication/zenodo-v4/Manuscript/v4.1"
