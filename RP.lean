@@ -8,3 +8,5 @@ import RP.OrbitChallenge
 import RP.OrbitSolution
 import RP.LimitChallenge
 import RP.LimitSolution
+import RP.CyclicChallenge
+import RP.CyclicSolution

@@ -17,7 +17,7 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The [sixteen initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139) passed compilation and the transitive axiom audit at commit `2f337b1`. The orbit modules prove the squared finite eigenpair bound with a supplied invariant reference norm and boundary power bounds. The new [limit statements](RP/LimitChallenge.lean) and [candidate proofs](RP/LimitSolution.lean) give the two-stage limit, polynomial decay and a scalar majorant of the exact Schur envelope; their CI status is pending. Actual matrix Schur growth, invariant reference norm construction, Hermitian metric existence, cohomological realization and complete Ramanujan–Petersson remain separate obligations.
+The [twenty-one initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196) passed compilation and the transitive axiom audit at commit `ffaf054`. The limit modules establish the two-stage limit under supplied power bounds and an invariant reference norm. The new [cyclic statements](RP/CyclicChallenge.lean) and [candidate proofs](RP/CyclicSolution.lean) use finite cyclic averaging to remove the invariant-norm hypothesis from the finite and asymptotic eigenpair bounds. Their CI status is pending. Actual matrix Schur growth, the separate Hermitian metric existence theorem, cohomological realization and complete Ramanujan–Petersson remain obligations.
 
 ## Local build
 Install Elan and Git, then run:

@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "sixteen_scoped_declarations_checked_five_new_candidates_pending",
+  "formal_status": "twenty_one_scoped_declarations_checked_six_new_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -716,49 +716,169 @@
       "declaration": "RP.Solution.polynomialTail",
       "statement": "RP.Challenge.PolynomialTail",
       "scope": "Geometric times polynomial tail decay using Mathlib v4.19.0",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitLimitBound",
       "statement": "RP.Challenge.OrbitLimitBound",
       "scope": "Two-stage limit from finite eigenpair bound with supplied vanishing boundary tails and invariant reference norm",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.orbitFiniteBound",
         "RP.Solution.limitRemoval"
-      ]
+      ],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitPolynomialBound",
       "statement": "RP.Challenge.OrbitPolynomialBound",
       "scope": "Eigenpair bound from polynomially bounded squared boundary powers",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.orbitLimitBound",
         "RP.Solution.polynomialTail"
-      ]
+      ],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurEnvelopePolynomial",
       "statement": "RP.Challenge.SchurEnvelopePolynomial",
       "scope": "Polynomial majorant of the exact scalar binomial Schur envelope, not matrix growth",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitSchurBound",
       "statement": "RP.Challenge.OrbitSchurBound",
       "scope": "Eigenpair bound from supplied exact Schur boundary estimates and invariant reference norm",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.orbitPolynomialBound",
         "RP.Solution.schurEnvelopePolynomial"
+      ],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.cyclicInvariant",
+      "statement": "RP.Challenge.CyclicInvariant",
+      "scope": "Cyclic sum invariance under finite order, arbitrary real-valued function",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.cyclicCenter",
+      "statement": "RP.Challenge.CyclicCenter",
+      "scope": "Cyclic sum central term lower bound",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.cyclicLiftBound",
+      "statement": "RP.Challenge.CyclicLiftBound",
+      "scope": "Transfer of a pointwise inequality through finite cyclic averaging",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orbitStepBounds",
+      "statement": "RP.Challenge.OrbitStepBounds",
+      "scope": "Direct and inverse orbit-energy steps assuming squared boundary bounds",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitCenter",
+        "RP.Solution.energyShifts",
+        "RP.Solution.orbitShift"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.cyclicFiniteBound",
+      "statement": "RP.Challenge.CyclicFiniteBound",
+      "scope": "Finite eigenpair bound using finite order D, not a D-invariant norm",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.cyclicInvariant",
+        "RP.Solution.cyclicCenter",
+        "RP.Solution.cyclicLiftBound",
+        "RP.Solution.orbitStepBounds",
+        "RP.Solution.orbitCenter",
+        "RP.Solution.orbitHomogeneity",
+        "RP.Solution.orbitAddBound"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.cyclicSchurBound",
+      "statement": "RP.Challenge.CyclicSchurBound",
+      "scope": "Asymptotic eigenpair bound using finite order D and supplied matrix Schur estimates",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.cyclicFiniteBound",
+        "RP.Solution.schurEnvelopePolynomial",
+        "RP.Solution.polynomialTail",
+        "RP.Solution.limitRemoval"
       ]
     }
   ]

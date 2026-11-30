@@ -51,3 +51,17 @@ import RP
 #check RP.Solution.orbitPolynomialBound
 #check RP.Solution.schurEnvelopePolynomial
 #check RP.Solution.orbitSchurBound
+
+#print axioms RP.Solution.cyclicInvariant
+#print axioms RP.Solution.cyclicCenter
+#print axioms RP.Solution.cyclicLiftBound
+#print axioms RP.Solution.orbitStepBounds
+#print axioms RP.Solution.cyclicFiniteBound
+#print axioms RP.Solution.cyclicSchurBound
+
+#check RP.Solution.cyclicInvariant
+#check RP.Solution.cyclicCenter
+#check RP.Solution.cyclicLiftBound
+#check RP.Solution.orbitStepBounds
+#check RP.Solution.cyclicFiniteBound
+#check RP.Solution.cyclicSchurBound

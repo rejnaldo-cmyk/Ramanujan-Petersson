@@ -26,6 +26,12 @@ expected = [
     "RP.Solution.orbitPolynomialBound",
     "RP.Solution.schurEnvelopePolynomial",
     "RP.Solution.orbitSchurBound",
+    "RP.Solution.cyclicInvariant",
+    "RP.Solution.cyclicCenter",
+    "RP.Solution.cyclicLiftBound",
+    "RP.Solution.orbitStepBounds",
+    "RP.Solution.cyclicFiniteBound",
+    "RP.Solution.cyclicSchurBound",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:
