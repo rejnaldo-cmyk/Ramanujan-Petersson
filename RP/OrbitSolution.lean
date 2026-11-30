@@ -16,6 +16,8 @@ theorem orbitShift : OrbitShift.{u} := by
   unfold orbitEnergy finiteEnergy window orbitData
   apply Finset.sum_congr rfl
   intro i _
+  change bilateralWeight r L i * ‖(A ^ ((0 : ℤ) + (i : ℤ) - (L : ℤ))) ((A ^ s) v)‖ ^ 2 =
+    bilateralWeight r L i * ‖(A ^ (s + (i : ℤ) - (L : ℤ))) v‖ ^ 2
   rw [← LinearEquiv.mul_apply, ← zpow_add]
   have h : (0 : ℤ) + (i : ℤ) - (L : ℤ) + s =
       s + (i : ℤ) - (L : ℤ) := by omega
@@ -32,6 +34,8 @@ theorem orbitInvariant : OrbitInvariant.{u} := by
   unfold orbitEnergy finiteEnergy window orbitData
   apply Finset.sum_congr rfl
   intro i _
+  change bilateralWeight r L i * ‖(A ^ ((0 : ℤ) + (i : ℤ) - (L : ℤ))) (D v)‖ ^ 2 =
+    bilateralWeight r L i * ‖(A ^ ((0 : ℤ) + (i : ℤ) - (L : ℤ))) v‖ ^ 2
   rw [← LinearEquiv.mul_apply, (hc.zpow_left _).eq, LinearEquiv.mul_apply, hd]
 
 theorem orbitHomogeneity : OrbitHomogeneity.{u} := by
@@ -40,6 +44,8 @@ theorem orbitHomogeneity : OrbitHomogeneity.{u} := by
   rw [Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro i _
+  change bilateralWeight r L i * ‖(A ^ ((0 : ℤ) + (i : ℤ) - (L : ℤ))) (a • v)‖ ^ 2 =
+    ‖a‖ ^ 2 * (bilateralWeight r L i * ‖(A ^ ((0 : ℤ) + (i : ℤ) - (L : ℤ))) v‖ ^ 2)
   rw [map_smul, norm_smul, mul_pow]
   ring
 
