@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "ten_scoped_declarations_checked_six_new_candidates_pending",
+  "formal_status": "sixteen_scoped_declarations_checked_five_new_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -593,49 +593,104 @@
       "declaration": "RP.Solution.orbitShift",
       "statement": "RP.Challenge.OrbitShift",
       "scope": "Reindexing the actual integer powers of an invertible complex linear map",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitCenter",
       "statement": "RP.Challenge.OrbitCenter",
       "scope": "Actual orbit energy dominates the squared norm",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.energyCenter"
-      ]
+      ],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitInvariant",
       "statement": "RP.Challenge.OrbitInvariant",
       "scope": "Invariance of finite orbit energy under a commuting norm-preserving automorphism",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitHomogeneity",
       "statement": "RP.Challenge.OrbitHomogeneity",
       "scope": "Complex scalar homogeneity of finite orbit energy",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitAddBound",
       "statement": "RP.Challenge.OrbitAddBound",
       "scope": "Squared two-vector triangle estimate for the actual orbit energy",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitFiniteBound",
       "statement": "RP.Challenge.OrbitFiniteBound",
       "scope": "Squared finite eigenpair bound with supplied invariant reference norm and boundary squared-power bound; Schur growth not asserted",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.orbitShift",
@@ -644,6 +699,66 @@
         "RP.Solution.orbitHomogeneity",
         "RP.Solution.orbitAddBound",
         "RP.Solution.energyShifts"
+      ],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.polynomialTail",
+      "statement": "RP.Challenge.PolynomialTail",
+      "scope": "Geometric times polynomial tail decay using Mathlib v4.19.0",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orbitLimitBound",
+      "statement": "RP.Challenge.OrbitLimitBound",
+      "scope": "Two-stage limit from finite eigenpair bound with supplied vanishing boundary tails and invariant reference norm",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitFiniteBound",
+        "RP.Solution.limitRemoval"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.orbitPolynomialBound",
+      "statement": "RP.Challenge.OrbitPolynomialBound",
+      "scope": "Eigenpair bound from polynomially bounded squared boundary powers",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitLimitBound",
+        "RP.Solution.polynomialTail"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.schurEnvelopePolynomial",
+      "statement": "RP.Challenge.SchurEnvelopePolynomial",
+      "scope": "Polynomial majorant of the exact scalar binomial Schur envelope, not matrix growth",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orbitSchurBound",
+      "statement": "RP.Challenge.OrbitSchurBound",
+      "scope": "Eigenpair bound from supplied exact Schur boundary estimates and invariant reference norm",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitPolynomialBound",
+        "RP.Solution.schurEnvelopePolynomial"
       ]
     }
   ]

@@ -39,3 +39,15 @@ import RP
 #check RP.Solution.orbitHomogeneity
 #check RP.Solution.orbitAddBound
 #check RP.Solution.orbitFiniteBound
+
+#print axioms RP.Solution.polynomialTail
+#print axioms RP.Solution.orbitLimitBound
+#print axioms RP.Solution.orbitPolynomialBound
+#print axioms RP.Solution.schurEnvelopePolynomial
+#print axioms RP.Solution.orbitSchurBound
+
+#check RP.Solution.polynomialTail
+#check RP.Solution.orbitLimitBound
+#check RP.Solution.orbitPolynomialBound
+#check RP.Solution.schurEnvelopePolynomial
+#check RP.Solution.orbitSchurBound

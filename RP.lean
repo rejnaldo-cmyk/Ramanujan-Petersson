@@ -6,3 +6,5 @@ import RP.EnergyChallenge
 import RP.EnergySolution
 import RP.OrbitChallenge
 import RP.OrbitSolution
+import RP.LimitChallenge
+import RP.LimitSolution
