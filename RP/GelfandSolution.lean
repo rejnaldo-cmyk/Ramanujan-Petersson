@@ -15,7 +15,7 @@ open RP.Challenge
 theorem gelfandPowerBound : GelfandPowerBound.{u} := by
   intro R _ _ _ T c hT hc
   have hcpos : 0 < c := lt_trans zero_lt_one hc
-  have hco : (1 : ℝ≥0∞) < ENNReal.ofReal c := by
+  have hco : (1 : ENNReal) < ENNReal.ofReal c := by
     rw [← ENNReal.ofReal_one]
     exact (ENNReal.ofReal_lt_ofReal_iff hcpos).2 hc
   have hev := (spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius T).eventually_lt_const
@@ -52,8 +52,11 @@ theorem gelfandBoundaryBound : GelfandBoundaryBound.{u} := by
   have h := hN (L + 1) hLn
   have hplus : (T ^ (L + 1)) x = (A ^ ((L : ℤ) + 1)) x := by
     rw [continuousPowerBridge V A T hT]
+    have hcast : ((L + 1 : ℕ) : ℤ) = (L : ℤ) + 1 := by omega
     have he : (A ^ (L + 1 : ℕ)) = A ^ ((L : ℤ) + 1) := by
-      simp only [Nat.cast_add, Nat.cast_one, zpow_natCast]
+      calc
+        _ = A ^ ((L + 1 : ℕ) : ℤ) := (zpow_natCast A (L + 1)).symm
+        _ = _ := congrArg (fun n : ℤ => A ^ n) hcast
     rw [he]
   have hminus : (S ^ (L + 1)) x = (A ^ (-(L : ℤ) - 1)) x := by
     rw [continuousPowerBridge V A.symm S hS]
