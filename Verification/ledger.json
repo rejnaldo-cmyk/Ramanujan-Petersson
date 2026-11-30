@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "three_scoped_declarations_checked_two_new_candidates_pending",
+  "formal_status": "five_scoped_declarations_checked_five_new_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -451,21 +451,87 @@
       "declaration": "RP.Solution.gaugeEigenvalueBound",
       "statement": "RP.Challenge.GaugeEigenvalueBound",
       "scope": "Fixed-parameter eigenpair extraction, assuming an adapted positive gauge",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
       "dependencies": [
         "RP.Solution.eigenvalueCancellation"
-      ]
+      ],
+      "evidence": {
+        "commit": "bd10029257b291663dfa65df36ddba1ac9a33de7",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46468583747",
+        "job_id": 142023926519,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.metricEigenvalueBound",
       "statement": "RP.Challenge.MetricEigenvalueBound",
       "scope": "Eigenpair extraction conditional on existence of adapted gauges for every b>1; no proof of that existence",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
       "dependencies": [
         "RP.Solution.gaugeEigenvalueBound",
         "RP.Solution.limitRemoval"
+      ],
+      "evidence": {
+        "commit": "bd10029257b291663dfa65df36ddba1ac9a33de7",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46468583747",
+        "job_id": 142023926519,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.windowForward",
+      "statement": "RP.Challenge.WindowForward",
+      "scope": "Generic forward shift of a finite nonnegative weighted window",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.windowBackward",
+      "statement": "RP.Challenge.WindowBackward",
+      "scope": "Generic backward shift of a finite nonnegative weighted window",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.weightAdjacency",
+      "statement": "RP.Challenge.WeightAdjacency",
+      "scope": "Adjacent weight ratios of the actual centered geometric weights",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.energyCenter",
+      "statement": "RP.Challenge.EnergyCenter",
+      "scope": "Central term lower bound for the actual finite bilateral sum",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.energyShifts",
+      "statement": "RP.Challenge.EnergyShifts",
+      "scope": "Both exact finite bilateral shifts, scaled by r=b^-2; abstract nonnegative real orbit data",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.windowForward",
+        "RP.Solution.windowBackward",
+        "RP.Solution.weightAdjacency"
       ]
     }
   ]

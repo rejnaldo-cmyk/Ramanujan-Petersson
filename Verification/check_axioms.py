@@ -10,6 +10,11 @@ expected = [
     "RP.Solution.limitRemoval",
     "RP.Solution.gaugeEigenvalueBound",
     "RP.Solution.metricEigenvalueBound",
+    "RP.Solution.windowForward",
+    "RP.Solution.windowBackward",
+    "RP.Solution.weightAdjacency",
+    "RP.Solution.energyCenter",
+    "RP.Solution.energyShifts",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:

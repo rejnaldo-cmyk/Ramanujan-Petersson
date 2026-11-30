@@ -13,3 +13,15 @@ import RP
 
 #check RP.Solution.gaugeEigenvalueBound
 #check RP.Solution.metricEigenvalueBound
+
+#print axioms RP.Solution.windowForward
+#print axioms RP.Solution.windowBackward
+#print axioms RP.Solution.weightAdjacency
+#print axioms RP.Solution.energyCenter
+#print axioms RP.Solution.energyShifts
+
+#check RP.Solution.windowForward
+#check RP.Solution.windowBackward
+#check RP.Solution.weightAdjacency
+#check RP.Solution.energyCenter
+#check RP.Solution.energyShifts
