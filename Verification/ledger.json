@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "five_scoped_declarations_checked_five_new_candidates_pending",
+  "formal_status": "ten_scoped_declarations_checked_six_new_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -494,44 +494,156 @@
       "declaration": "RP.Solution.windowForward",
       "statement": "RP.Challenge.WindowForward",
       "scope": "Generic forward shift of a finite nonnegative weighted window",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.windowBackward",
       "statement": "RP.Challenge.WindowBackward",
       "scope": "Generic backward shift of a finite nonnegative weighted window",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.weightAdjacency",
       "statement": "RP.Challenge.WeightAdjacency",
       "scope": "Adjacent weight ratios of the actual centered geometric weights",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.energyCenter",
       "statement": "RP.Challenge.EnergyCenter",
       "scope": "Central term lower bound for the actual finite bilateral sum",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.energyShifts",
       "statement": "RP.Challenge.EnergyShifts",
       "scope": "Both exact finite bilateral shifts, scaled by r=b^-2; abstract nonnegative real orbit data",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.windowForward",
         "RP.Solution.windowBackward",
         "RP.Solution.weightAdjacency"
+      ],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitShift",
+      "statement": "RP.Challenge.OrbitShift",
+      "scope": "Reindexing the actual integer powers of an invertible complex linear map",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orbitCenter",
+      "statement": "RP.Challenge.OrbitCenter",
+      "scope": "Actual orbit energy dominates the squared norm",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.energyCenter"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.orbitInvariant",
+      "statement": "RP.Challenge.OrbitInvariant",
+      "scope": "Invariance of finite orbit energy under a commuting norm-preserving automorphism",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orbitHomogeneity",
+      "statement": "RP.Challenge.OrbitHomogeneity",
+      "scope": "Complex scalar homogeneity of finite orbit energy",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orbitAddBound",
+      "statement": "RP.Challenge.OrbitAddBound",
+      "scope": "Squared two-vector triangle estimate for the actual orbit energy",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orbitFiniteBound",
+      "statement": "RP.Challenge.OrbitFiniteBound",
+      "scope": "Squared finite eigenpair bound with supplied invariant reference norm and boundary squared-power bound; Schur growth not asserted",
+      "status": "pending",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitShift",
+        "RP.Solution.orbitCenter",
+        "RP.Solution.orbitInvariant",
+        "RP.Solution.orbitHomogeneity",
+        "RP.Solution.orbitAddBound",
+        "RP.Solution.energyShifts"
       ]
     }
   ]

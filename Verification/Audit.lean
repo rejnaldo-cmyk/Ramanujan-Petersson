@@ -25,3 +25,17 @@ import RP
 #check RP.Solution.weightAdjacency
 #check RP.Solution.energyCenter
 #check RP.Solution.energyShifts
+
+#print axioms RP.Solution.orbitShift
+#print axioms RP.Solution.orbitCenter
+#print axioms RP.Solution.orbitInvariant
+#print axioms RP.Solution.orbitHomogeneity
+#print axioms RP.Solution.orbitAddBound
+#print axioms RP.Solution.orbitFiniteBound
+
+#check RP.Solution.orbitShift
+#check RP.Solution.orbitCenter
+#check RP.Solution.orbitInvariant
+#check RP.Solution.orbitHomogeneity
+#check RP.Solution.orbitAddBound
+#check RP.Solution.orbitFiniteBound

@@ -15,6 +15,12 @@ expected = [
     "RP.Solution.weightAdjacency",
     "RP.Solution.energyCenter",
     "RP.Solution.energyShifts",
+    "RP.Solution.orbitShift",
+    "RP.Solution.orbitCenter",
+    "RP.Solution.orbitInvariant",
+    "RP.Solution.orbitHomogeneity",
+    "RP.Solution.orbitAddBound",
+    "RP.Solution.orbitFiniteBound",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:

@@ -17,7 +17,7 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The [five initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46468583747) passed compilation and the transitive axiom audit at commit `bd100292`. The [operatorial statements](RP/OperatorChallenge.lean) and [proofs](RP/OperatorSolution.lean) establish eigenvalue extraction conditional on adapted gauge existence. The new [finite energy statements](RP/EnergyChallenge.lean) and [candidate proofs](RP/EnergySolution.lean) formalize the centered scalar window and exact boundary shifts; their CI status is pending. The metric existence theorem, cohomological realization and complete Ramanujan–Petersson theorem are not represented as checked Lean theorems.
+The [ten initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524) passed compilation and the transitive axiom audit at commit `3b6a835`. The operatorial modules establish conditional eigenvalue extraction; the finite energy modules establish the scalar window and exact boundary shifts. The new [orbit statements](RP/OrbitChallenge.lean) and [candidate proofs](RP/OrbitSolution.lean) lift these results to actual integer powers of linear automorphisms, with a squared finite eigenpair bound conditional on an invariant reference norm and a supplied boundary bound. Their CI status is pending. The Hermitian metric construction, Schur growth, cohomological realization and complete Ramanujan–Petersson theorem are not represented as checked Lean theorems.
 
 ## Local build
 Install Elan and Git, then run:
