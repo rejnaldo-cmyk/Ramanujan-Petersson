@@ -17,7 +17,7 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The [twenty-one initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196) passed compilation and the transitive axiom audit at commit `ffaf054`. The limit modules establish the two-stage limit under supplied power bounds and an invariant reference norm. The new [cyclic statements](RP/CyclicChallenge.lean) and [candidate proofs](RP/CyclicSolution.lean) use finite cyclic averaging to remove the invariant-norm hypothesis from the finite and asymptotic eigenpair bounds. Their CI status is pending. Actual matrix Schur growth, the separate Hermitian metric existence theorem, cohomological realization and complete Ramanujan–Petersson remain obligations.
+The [twenty-seven initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847) passed compilation and the transitive axiom audit at commit `a85464a`. The cyclic modules remove the invariant-norm assumption in eigenpair extraction. The new [Gelfand statements](RP/GelfandChallenge.lean) and [candidate proofs](RP/GelfandSolution.lean) seek the eigenpair bound directly from the spectral radii of continuous representatives of A and A inverse, on a complex Banach space. Their CI status is pending. The separate explicit Schur estimate, finite-dimensional spectral adapter, Hermitian metric existence theorem, cohomological realization and complete Ramanujan–Petersson remain obligations.
 
 ## Local build
 Install Elan and Git, then run:

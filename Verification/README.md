@@ -35,3 +35,7 @@ For each authorized node record the manuscript label, formal declaration if any,
 
 ## External imports
 Deligne 1969, §§2–4 (especially 4.8–4.9): comparison, congruence and specialization. Deligne 1980, Corollary 3.3.6 and §3.7.1: purity. These are separate mathematical obligations for the full formal proof. They are not introduced as new assumptions in the Lean code.
+
+## Gelfand route
+
+CyclicChallenge and CyclicSolution passed compilation and axiom audit in run 46505018847 at commit a85464a. The Gelfand route is a separate candidate route to RP-OP@4, using `spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius` from Mathlib v4.19.0, with continuity representatives and completeness explicit. It does not assert the Schur polynomial estimate or finite-dimensional spectral adapter, nor does the eigenpair conclusion alone establish the full spectrum bound on arbitrary infinite-dimensional Banach spaces. L5 authorization remains separate.

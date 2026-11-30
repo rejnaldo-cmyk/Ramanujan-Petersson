@@ -10,3 +10,5 @@ import RP.LimitChallenge
 import RP.LimitSolution
 import RP.CyclicChallenge
 import RP.CyclicSolution
+import RP.GelfandChallenge
+import RP.GelfandSolution

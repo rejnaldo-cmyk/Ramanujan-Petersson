@@ -65,3 +65,13 @@ import RP
 #check RP.Solution.orbitStepBounds
 #check RP.Solution.cyclicFiniteBound
 #check RP.Solution.cyclicSchurBound
+
+#print axioms RP.Solution.gelfandPowerBound
+#print axioms RP.Solution.continuousPowerBridge
+#print axioms RP.Solution.gelfandBoundaryBound
+#print axioms RP.Solution.cyclicGelfandBound
+
+#check RP.Solution.gelfandPowerBound
+#check RP.Solution.continuousPowerBridge
+#check RP.Solution.gelfandBoundaryBound
+#check RP.Solution.cyclicGelfandBound

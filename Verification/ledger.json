@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "twenty_one_scoped_declarations_checked_six_new_candidates_pending",
+  "formal_status": "twenty_seven_scoped_declarations_checked_four_new_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -820,43 +820,87 @@
       "declaration": "RP.Solution.cyclicInvariant",
       "statement": "RP.Challenge.CyclicInvariant",
       "scope": "Cyclic sum invariance under finite order, arbitrary real-valued function",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.cyclicCenter",
       "statement": "RP.Challenge.CyclicCenter",
       "scope": "Cyclic sum central term lower bound",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.cyclicLiftBound",
       "statement": "RP.Challenge.CyclicLiftBound",
       "scope": "Transfer of a pointwise inequality through finite cyclic averaging",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.orbitStepBounds",
       "statement": "RP.Challenge.OrbitStepBounds",
       "scope": "Direct and inverse orbit-energy steps assuming squared boundary bounds",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.orbitCenter",
         "RP.Solution.energyShifts",
         "RP.Solution.orbitShift"
-      ]
+      ],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.cyclicFiniteBound",
       "statement": "RP.Challenge.CyclicFiniteBound",
       "scope": "Finite eigenpair bound using finite order D, not a D-invariant norm",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.cyclicInvariant",
@@ -866,18 +910,79 @@
         "RP.Solution.orbitCenter",
         "RP.Solution.orbitHomogeneity",
         "RP.Solution.orbitAddBound"
-      ]
+      ],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.cyclicSchurBound",
       "statement": "RP.Challenge.CyclicSchurBound",
       "scope": "Asymptotic eigenpair bound using finite order D and supplied matrix Schur estimates",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-FIN@4",
       "dependencies": [
         "RP.Solution.cyclicFiniteBound",
         "RP.Solution.schurEnvelopePolynomial",
         "RP.Solution.polynomialTail",
+        "RP.Solution.limitRemoval"
+      ],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.gelfandPowerBound",
+      "statement": "RP.Challenge.GelfandPowerBound",
+      "scope": "Eventual exponential power bound from Mathlib Gelfand formula in a complex Banach algebra",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.continuousPowerBridge",
+      "statement": "RP.Challenge.ContinuousPowerBridge",
+      "scope": "Pointwise identification of powers of a continuous representative and a linear automorphism",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.gelfandBoundaryBound",
+      "statement": "RP.Challenge.GelfandBoundaryBound",
+      "scope": "Eventual common squared boundary bounds from spectral radii of the continuous representatives",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.gelfandPowerBound",
+        "RP.Solution.continuousPowerBridge"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.cyclicGelfandBound",
+      "statement": "RP.Challenge.CyclicGelfandBound",
+      "scope": "Eigenpair bound from Gelfand growth and finite cyclic energy; Banach space, continuous representatives explicit, no Schur or invariant-norm hypothesis",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.gelfandBoundaryBound",
+        "RP.Solution.cyclicFiniteBound",
         "RP.Solution.limitRemoval"
       ]
     }

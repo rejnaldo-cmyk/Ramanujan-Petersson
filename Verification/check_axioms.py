@@ -32,6 +32,10 @@ expected = [
     "RP.Solution.orbitStepBounds",
     "RP.Solution.cyclicFiniteBound",
     "RP.Solution.cyclicSchurBound",
+    "RP.Solution.gelfandPowerBound",
+    "RP.Solution.continuousPowerBridge",
+    "RP.Solution.gelfandBoundaryBound",
+    "RP.Solution.cyclicGelfandBound",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:
