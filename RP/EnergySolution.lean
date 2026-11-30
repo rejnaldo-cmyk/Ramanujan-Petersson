@@ -129,7 +129,6 @@ theorem energyShifts : EnergyShifts := by
     have hboundary : v 0 = u (s - (L : ℤ) - 1) := by
       dsimp [v]
       congr 1
-      push_cast
       ring
     rw [hshift, hleft, hboundary] at h
     exact h
