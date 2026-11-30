@@ -1,0 +1,24 @@
+"""Check the transitive axiom report for the explicitly scoped formal claims."""
+import re
+import sys
+from pathlib import Path
+
+allowed = {"propext", "Classical.choice", "Quot.sound"}
+expected = [
+    "RP.Solution.scalarBound",
+    "RP.Solution.eigenvalueCancellation",
+    "RP.Solution.limitRemoval",
+]
+report = Path(sys.argv[1]).read_text(encoding="utf-8")
+for name in expected:
+    pattern = (
+        r"'" + re.escape(name)
+        + r"'\s+(?:depends on axioms:\s*\[([^\]]*)\]|does not depend on any axioms)"
+    )
+    match = re.search(pattern, report)
+    if match is None:
+        raise SystemExit(f"Missing axiom report: {name}")
+    used = {a.strip() for a in (match.group(1) or "").split(",") if a.strip()}
+    if not used <= allowed:
+        raise SystemExit(f"Unexpected dependencies for {name}: {used - allowed}")
+    print(f"{name}: allowed dependencies {sorted(used)}")

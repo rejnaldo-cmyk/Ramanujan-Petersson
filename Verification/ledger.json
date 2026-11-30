@@ -1,0 +1,418 @@
+{
+  "baseline": "v4",
+  "reference_date": "2026-11-29",
+  "formal_status": "pending",
+  "L5_authorizations": [],
+  "nodes": [
+    {
+      "id": "RP-SCHUR@4",
+      "latex_label": "schur",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-METRIC@4",
+      "latex_label": "metric",
+      "dependencies": [
+        "RP-SCHUR@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-OP@4",
+      "latex_label": "op",
+      "dependencies": [
+        "RP-METRIC@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-FIN@4",
+      "latex_label": "finite",
+      "dependencies": [
+        "RP-SCHUR@4",
+        "RP-METRIC@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-VAR@4",
+      "latex_label": "var",
+      "dependencies": [
+        "RP-METRIC@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-LEVEL@4",
+      "latex_label": "levelcompat",
+      "dependencies": [
+        "IMP-COMP",
+        "IMP-CONG"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-T@4",
+      "latex_label": "main",
+      "dependencies": [
+        "RP-LEVEL@4",
+        "IMP-COMP",
+        "IMP-CONG",
+        "IMP-PURE",
+        "RP-OP@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-COH-FIN@4",
+      "latex_label": "cohomfinite",
+      "dependencies": [
+        "RP-FIN@4",
+        "RP-LEVEL@4",
+        "IMP-COMP",
+        "IMP-CONG",
+        "IMP-PURE"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-FEJER@4",
+      "latex_label": "fejer",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-RADIUS@4",
+      "latex_label": "radius",
+      "dependencies": [
+        "RP-FEJER@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-EXTERIOR@4",
+      "latex_label": "exterior",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-W@4",
+      "latex_label": "wasserstein",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-CHEB@4",
+      "latex_label": "cheb",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-GRAM@4",
+      "latex_label": "gram",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-MOMENTGRAM@4",
+      "latex_label": "momentgram",
+      "dependencies": [
+        "RP-GRAM@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-MAASS@4",
+      "latex_label": "maass",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-SIGNED@4",
+      "latex_label": "signedgrowth",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-RES@4",
+      "latex_label": "resolvent",
+      "dependencies": [
+        "RP-SIGNED@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    }
+  ],
+  "imports": [
+    {
+      "id": "IMP-COMP",
+      "reference": "Deligne 1969 §§2–4",
+      "status": "external_import_pending_formalization"
+    },
+    {
+      "id": "IMP-CONG",
+      "reference": "Deligne 1969 4.8–4.9",
+      "status": "external_import_pending_formalization"
+    },
+    {
+      "id": "IMP-PURE",
+      "reference": "Deligne 1980 3.3.6 and 3.7.1",
+      "status": "external_import_pending_formalization"
+    }
+  ],
+  "alternative_routes": [
+    {
+      "target": "RP-OP@4",
+      "route": "simultaneous triangularization, manuscript Remark 2.4",
+      "status": "text_candidate"
+    },
+    {
+      "target": "RP-T@4",
+      "route": "trace certificate, manuscript §4.1",
+      "requires": [
+        "IMP-COMP",
+        "IMP-CONG",
+        "IMP-PURE",
+        "RP-LEVEL@4",
+        "RP-RADIUS@4"
+      ],
+      "status": "text_candidate"
+    }
+  ],
+  "formal_candidates": [
+    {
+      "declaration": "RP.Solution.scalarBound",
+      "scope": "Scalar component of Remark 2.4 only",
+      "statement": "RP.Challenge.ScalarBound",
+      "status": "pending"
+    },
+    {
+      "declaration": "RP.Solution.eigenvalueCancellation",
+      "scope": "Positive eigenvector norm cancellation in operatorial extraction only",
+      "statement": "RP.Challenge.EigenvalueCancellation",
+      "status": "pending"
+    },
+    {
+      "declaration": "RP.Solution.limitRemoval",
+      "scope": "Removal of b > 1 in operatorial extraction only",
+      "statement": "RP.Challenge.LimitRemoval",
+      "status": "pending"
+    }
+  ]
+}
