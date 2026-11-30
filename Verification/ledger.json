@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "pending",
+  "formal_status": "three_scoped_declarations_checked_two_new_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -400,19 +400,73 @@
       "declaration": "RP.Solution.scalarBound",
       "scope": "Scalar component of Remark 2.4 only",
       "statement": "RP.Challenge.ScalarBound",
-      "status": "pending"
+      "status": "LEAN-CHECKED",
+      "evidence": {
+        "commit": "9e743033e6dd0543ae5c819ed9959d9ac3482e28",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46463176179",
+        "job_id": 142004623693,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.eigenvalueCancellation",
       "scope": "Positive eigenvector norm cancellation in operatorial extraction only",
       "statement": "RP.Challenge.EigenvalueCancellation",
-      "status": "pending"
+      "status": "LEAN-CHECKED",
+      "evidence": {
+        "commit": "9e743033e6dd0543ae5c819ed9959d9ac3482e28",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46463176179",
+        "job_id": 142004623693,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.limitRemoval",
       "scope": "Removal of b > 1 in operatorial extraction only",
       "statement": "RP.Challenge.LimitRemoval",
-      "status": "pending"
+      "status": "LEAN-CHECKED",
+      "evidence": {
+        "commit": "9e743033e6dd0543ae5c819ed9959d9ac3482e28",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46463176179",
+        "job_id": 142004623693,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.gaugeEigenvalueBound",
+      "statement": "RP.Challenge.GaugeEigenvalueBound",
+      "scope": "Fixed-parameter eigenpair extraction, assuming an adapted positive gauge",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.eigenvalueCancellation"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.metricEigenvalueBound",
+      "statement": "RP.Challenge.MetricEigenvalueBound",
+      "scope": "Eigenpair extraction conditional on existence of adapted gauges for every b>1; no proof of that existence",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.gaugeEigenvalueBound",
+        "RP.Solution.limitRemoval"
+      ]
     }
   ]
 }

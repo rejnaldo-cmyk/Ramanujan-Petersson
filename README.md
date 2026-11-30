@@ -17,12 +17,11 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The initial Lean scope is limited to the scalar simultaneous-triangularization consequence and two elementary steps in the operatorial extraction. The cohomological realization and complete Ramanujan–Petersson theorem are not represented as checked Lean theorems.
+The [initial three declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46463176179) passed compilation and the transitive axiom audit at commit `9e743033`. The new [operatorial statements](RP/OperatorChallenge.lean) and [candidate proofs](RP/OperatorSolution.lean) address the eigenvalue extraction conditional on adapted gauge existence; their CI status is pending. The metric existence theorem, cohomological realization and complete Ramanujan–Petersson theorem are not represented as checked Lean theorems.
 
 ## Local build
 Install Elan and Git, then run:
 ```sh
-lake update
 lake exe cache get
 lake build
 lake env lean Verification/Audit.lean
