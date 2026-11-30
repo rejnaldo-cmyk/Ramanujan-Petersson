@@ -36,6 +36,9 @@ expected = [
     "RP.Solution.continuousPowerBridge",
     "RP.Solution.gelfandBoundaryBound",
     "RP.Solution.cyclicGelfandBound",
+    "RP.Solution.spectrumRadiusBound",
+    "RP.Solution.inverseUnimodular",
+    "RP.Solution.finiteDimensionalExtraction",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:

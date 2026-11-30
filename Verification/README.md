@@ -39,3 +39,7 @@ Deligne 1969, §§2–4 (especially 4.8–4.9): comparison, congruence and speci
 ## Gelfand route
 
 CyclicChallenge and CyclicSolution passed compilation and axiom audit in run 46505018847 at commit a85464a. The Gelfand route is a separate candidate route to RP-OP@4, using `spectrum.pow_norm_pow_one_div_tendsto_nhds_spectralRadius` from Mathlib v4.19.0, with continuity representatives and completeness explicit. It does not assert the Schur polynomial estimate or finite-dimensional spectral adapter, nor does the eigenpair conclusion alone establish the full spectrum bound on arbitrary infinite-dimensional Banach spaces. L5 authorization remains separate.
+
+## Finite-dimensional spectral adapter
+
+The Gelfand modules passed compilation and axiom audit in run 46509289223 at commit 26bb618. SpectralChallenge and SpectralSolution add three candidates to bridge the actual algebraic spectrum with continuous endomorphisms and derive unimodularity of the inverse. The final candidate is a finite-dimensional spectral-radius statement, not merely an eigenpair assertion. It uses `Module.End.toContinuousLinearMap`, `AlgEquiv.spectrum_eq`, `FiniteDimensional.complete` and `Module.End.hasEigenvalue_iff_mem_spectrum` from Mathlib v4.19.0. No equality of radii to one is assumed in dimension zero. No new L5 authorization is made.

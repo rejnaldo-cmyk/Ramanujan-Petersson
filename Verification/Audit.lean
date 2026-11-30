@@ -75,3 +75,11 @@ import RP
 #check RP.Solution.continuousPowerBridge
 #check RP.Solution.gelfandBoundaryBound
 #check RP.Solution.cyclicGelfandBound
+
+#print axioms RP.Solution.spectrumRadiusBound
+#print axioms RP.Solution.inverseUnimodular
+#print axioms RP.Solution.finiteDimensionalExtraction
+
+#check RP.Solution.spectrumRadiusBound
+#check RP.Solution.inverseUnimodular
+#check RP.Solution.finiteDimensionalExtraction

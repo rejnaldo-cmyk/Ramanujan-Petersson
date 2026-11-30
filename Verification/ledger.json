@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "twenty_seven_scoped_declarations_checked_four_new_candidates_pending",
+  "formal_status": "thirty_one_scoped_declarations_checked_three_new_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -951,39 +951,111 @@
       "declaration": "RP.Solution.gelfandPowerBound",
       "statement": "RP.Challenge.GelfandPowerBound",
       "scope": "Eventual exponential power bound from Mathlib Gelfand formula in a complex Banach algebra",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.continuousPowerBridge",
       "statement": "RP.Challenge.ContinuousPowerBridge",
       "scope": "Pointwise identification of powers of a continuous representative and a linear automorphism",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.gelfandBoundaryBound",
       "statement": "RP.Challenge.GelfandBoundaryBound",
       "scope": "Eventual common squared boundary bounds from spectral radii of the continuous representatives",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
       "dependencies": [
         "RP.Solution.gelfandPowerBound",
         "RP.Solution.continuousPowerBridge"
-      ]
+      ],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.cyclicGelfandBound",
       "statement": "RP.Challenge.CyclicGelfandBound",
       "scope": "Eigenpair bound from Gelfand growth and finite cyclic energy; Banach space, continuous representatives explicit, no Schur or invariant-norm hypothesis",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
       "dependencies": [
         "RP.Solution.gelfandBoundaryBound",
         "RP.Solution.cyclicFiniteBound",
         "RP.Solution.limitRemoval"
+      ],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.spectrumRadiusBound",
+      "statement": "RP.Challenge.SpectrumRadiusBound",
+      "scope": "Pointwise spectral radius bound in a complex algebra",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.inverseUnimodular",
+      "statement": "RP.Challenge.InverseUnimodular",
+      "scope": "Inverse spectrum unimodular in finite dimensions",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.finiteDimensionalExtraction",
+      "statement": "RP.Challenge.FiniteDimensionalExtraction",
+      "scope": "Actual algebraic spectral radius of A+D A^-1 in finite dimensions via Gelfand and cyclic energy; not the explicit Schur estimate or Hermitian metric existence",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.spectrumRadiusBound",
+        "RP.Solution.inverseUnimodular",
+        "RP.Solution.cyclicGelfandBound"
       ]
     }
   ]

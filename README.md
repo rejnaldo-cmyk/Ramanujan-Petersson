@@ -17,7 +17,7 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The [twenty-seven initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847) passed compilation and the transitive axiom audit at commit `a85464a`. The cyclic modules remove the invariant-norm assumption in eigenpair extraction. The new [Gelfand statements](RP/GelfandChallenge.lean) and [candidate proofs](RP/GelfandSolution.lean) seek the eigenpair bound directly from the spectral radii of continuous representatives of A and A inverse, on a complex Banach space. Their CI status is pending. The separate explicit Schur estimate, finite-dimensional spectral adapter, Hermitian metric existence theorem, cohomological realization and complete Ramanujan–Petersson remain obligations.
+The [thirty-one initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223) passed compilation and the transitive axiom audit at commit `26bb618`. The Gelfand modules prove the eigenpair bound under the spectral-radius assumptions on continuous representatives. The new [spectral statements](RP/SpectralChallenge.lean) and [candidate proofs](RP/SpectralSolution.lean) target the actual finite-dimensional algebraic spectral radius from unimodularity and finite order, using the canonical algebra equivalence between linear and continuous linear endomorphisms. CI is pending. The separate explicit Schur estimate, Hermitian metric existence theorem, arithmetic realization and full Ramanujan–Petersson remain obligations.
 
 ## Local build
 Install Elan and Git, then run:

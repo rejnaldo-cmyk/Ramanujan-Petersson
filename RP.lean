@@ -12,3 +12,5 @@ import RP.CyclicChallenge
 import RP.CyclicSolution
 import RP.GelfandChallenge
 import RP.GelfandSolution
+import RP.SpectralChallenge
+import RP.SpectralSolution
