@@ -29,7 +29,7 @@ theorem cyclicInvariant : CyclicInvariant.{u} := by
           Finset.sum_range_succ' (fun j => f ((D ^ j) v)) n]
         have hend : f ((D ^ (n + 1)) v) = f ((D ^ (0 : ℕ)) v) := by
           rw [show D ^ (n + 1) = 1 from hq, pow_zero]
-        simpa only [hend]
+        simp only [hend]
 
 theorem cyclicCenter : CyclicCenter.{u} := by
   intro V _ _ q D f v hq hf
