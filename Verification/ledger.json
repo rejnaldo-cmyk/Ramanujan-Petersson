@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "thirty_four_scoped_declarations_checked_five_candidates_pending",
+  "formal_status": "thirty_nine_scoped_declarations_checked_two_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -393,6 +393,18 @@
         "RP-RADIUS@4"
       ],
       "status": "text_candidate"
+    },
+    {
+      "id": "RP-OP-GELFAND@1",
+      "target": "RP-OP@4",
+      "route": "Finite cyclic energy and Gelfand's formula; original hypA supplied by exact spectral adapter",
+      "requires": [
+        "RP.Solution.operatorialExtractionPaperExact"
+      ],
+      "dependency_type": "AND",
+      "status": "pending",
+      "checked_subroute": "RP.Solution.finiteDimensionalExtraction",
+      "scope": "Alternative proof of same spectral conclusion; no Hermitian metric existence or quantitative Schur assertion"
     }
   ],
   "formal_candidates": [
@@ -1095,48 +1107,168 @@
       "declaration": "RP.Solution.scaleAutomorphism",
       "statement": "RP.Challenge.ScaleAutomorphism",
       "scope": "Construct scalar-normalized automorphism and actual inverse",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-T@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.congruenceInverse",
       "statement": "RP.Challenge.CongruenceInverse",
       "scope": "Deduce V=s²F⁻¹ from the first congruence relation",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-T@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.normalizedPurity",
       "statement": "RP.Challenge.NormalizedPurity",
       "scope": "Deduce unimodular normalized spectrum from supplied purity",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-T@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.heckeFromCongruence",
       "statement": "RP.Challenge.HeckeFromCongruence",
       "scope": "Conditional Hecke eigenvalue bound from explicit linear algebra hypotheses; no arithmetic imports asserted",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-T@4",
       "dependencies": [
         "RP.Solution.scaleAutomorphism",
         "RP.Solution.congruenceInverse",
         "RP.Solution.normalizedPurity",
         "RP.Solution.finiteDimensionalExtraction"
-      ]
+      ],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.heckeRealWeightBound",
       "statement": "RP.Challenge.HeckeRealWeightBound",
       "scope": "Specialize the conditional Hecke estimate to the positive real Frobenius weight",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-T@4",
       "dependencies": [
         "RP.Solution.heckeFromCongruence"
+      ],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.spectralRadiiIffUnimodular",
+      "statement": "RP.Challenge.SpectralRadiiIffUnimodular",
+      "scope": "Biconditional between manuscript spectral radius hypotheses and actual unimodular spectrum, including dimension zero",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.spectrumRadiusBound",
+        "RP.Solution.inverseUnimodular"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.operatorialExtractionPaperExact",
+      "statement": "RP.Challenge.OperatorialExtractionPaperExact",
+      "scope": "Exact manuscript spectral hypotheses and conclusion with arbitrary ambient complex norm, via alternative Gelfand route; not a proof of metric existence",
+      "status": "pending",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.spectralRadiiIffUnimodular",
+        "RP.Solution.finiteDimensionalExtraction"
       ]
     }
-  ]
+  ],
+  "route_selection": {
+    "RP-OP@4": {
+      "type": "OR",
+      "routes": [
+        {
+          "id": "RP-OP-ORIGINAL@4",
+          "requires": [
+            "RP-METRIC@4"
+          ],
+          "dependency_type": "AND",
+          "status": "text_candidate"
+        },
+        {
+          "id": "RP-OP-GELFAND@1",
+          "requires": [
+            "RP.Solution.operatorialExtractionPaperExact"
+          ],
+          "dependency_type": "AND",
+          "status": "pending"
+        },
+        {
+          "id": "RP-OP-TRIANGULAR@4",
+          "route": "simultaneous triangularization, manuscript Remark 2.4",
+          "status": "text_candidate"
+        }
+      ],
+      "note": "Original node's dependencies and gates are preserved; alternative route is explicit and not an L5 authorization."
+    }
+  },
+  "semantic_audit": {
+    "date": "2026-12-01",
+    "baseline": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+    "hecke_baseline": "173c36944fbf8c6033865e4a928ceca93f460080",
+    "report": "Verification/SemanticAudit_2026-12-01.md",
+    "reviewed_declarations": 39,
+    "unresolved": [
+      "D1: Hermitian metric existence",
+      "D2: exact matrix Schur bound",
+      "D3: exact adapter candidate pending kernel",
+      "D4: full finite positive matrix certificate",
+      "D5: alternative route registered, integration/authorization pending"
+    ]
+  }
 }

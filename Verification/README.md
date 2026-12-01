@@ -51,3 +51,7 @@ The manuscript v4, subsection Completion by bilateral energy, uses F V = r² I, 
 ## Replay of spectral adapter and Hecke repair
 
 Run 46612975152 at f1c5319 passed both compilation and individual transitive axiom checks for all 34 declarations; the ledger now records the three spectral-adapter declarations as LEAN-CHECKED. Run 46613570538 at c1f4ca6 failed at HeckeSolution.lean line 92 (rewrite did not match ENNReal.ofReal of a norm). The repair uses an explicitly typed application of ENNReal.coe_nnreal_eq and transitivity, without changing challenge statements or CI policy. The five Hecke declarations remain pending. No new L5 authorization.
+
+## Semantic audit and exact hypothesis adapter — 2026-12-01
+
+Run 46616467786 at 173c369 passed all 39 individual axiom checks. The semantic audit is archived in `SemanticAudit_2026-12-01.md`. The original RP-OP@4 dependency on RP-METRIC@4 is retained; `route_selection` in ledger.json records a distinct OR alternative using the Gelfand route. PaperExactChallenge and PaperExactSolution add a biconditional and a theorem with the manuscript's exact spectral hypotheses. Both remain candidates until successful compilation and individual axiom checks. No change to frozen manuscript, previous Challenge/Solution files, toolchain or CI policy. No L5 authorization.

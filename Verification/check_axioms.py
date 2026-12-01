@@ -44,6 +44,8 @@ expected = [
     "RP.Solution.normalizedPurity",
     "RP.Solution.heckeFromCongruence",
     "RP.Solution.heckeRealWeightBound",
+    "RP.Solution.spectralRadiiIffUnimodular",
+    "RP.Solution.operatorialExtractionPaperExact",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:

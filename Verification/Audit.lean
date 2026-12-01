@@ -95,3 +95,9 @@ import RP
 #check RP.Solution.normalizedPurity
 #check RP.Solution.heckeFromCongruence
 #check RP.Solution.heckeRealWeightBound
+
+#print axioms RP.Solution.spectralRadiiIffUnimodular
+#print axioms RP.Solution.operatorialExtractionPaperExact
+
+#check RP.Solution.spectralRadiiIffUnimodular
+#check RP.Solution.operatorialExtractionPaperExact

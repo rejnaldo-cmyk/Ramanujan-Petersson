@@ -16,3 +16,5 @@ import RP.SpectralChallenge
 import RP.SpectralSolution
 import RP.HeckeChallenge
 import RP.HeckeSolution
+import RP.PaperExactChallenge
+import RP.PaperExactSolution
