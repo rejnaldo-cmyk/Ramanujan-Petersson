@@ -37,9 +37,10 @@ theorem inverseUnimodular : InverseUnimodular.{u} := by
     calc
       A x = (z⁻¹ * z) • A x := by rw [inv_mul_cancel₀ hz0, one_smul]
       _ = z⁻¹ • x := by rw [mul_smul, ← hmul]
-  have hx' : A.toLinearMap.HasEigenvector z⁻¹ x :=
+  have hx' : Module.End.HasEigenvector A.toLinearMap z⁻¹ x :=
     Module.End.hasEigenvector_iff.mpr ⟨Module.End.mem_eigenspace_iff.mpr hinv, hx0⟩
-  have hs := hx'.hasEigenvalue.mem_spectrum
+  have hs : z⁻¹ ∈ spectrum ℂ A.toLinearMap :=
+    Module.End.HasEigenvalue.mem_spectrum (Module.End.hasEigenvalue_of_hasEigenvector hx')
   have hn := hA z⁻¹ hs
   rw [norm_inv] at hn
   have hh := congrArg (fun t : ℝ => t⁻¹) hn
