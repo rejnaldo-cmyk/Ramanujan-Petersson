@@ -101,3 +101,21 @@ import RP
 
 #check RP.Solution.spectralRadiiIffUnimodular
 #check RP.Solution.operatorialExtractionPaperExact
+
+#print axioms RP.Solution.matrixOffsetProduct
+#print axioms RP.Solution.schurCoeffOffset
+#print axioms RP.Solution.schurTopWordVanishes
+#print axioms RP.Solution.schurTruncatedExpansion
+#print axioms RP.Solution.schurCoefficientNorm
+#print axioms RP.Solution.schurTruncatedNorm
+#print axioms RP.Solution.schurCoeffMap
+#print axioms RP.Solution.schurMatrixTransport
+
+#check RP.Solution.matrixOffsetProduct
+#check RP.Solution.schurCoeffOffset
+#check RP.Solution.schurTopWordVanishes
+#check RP.Solution.schurTruncatedExpansion
+#check RP.Solution.schurCoefficientNorm
+#check RP.Solution.schurTruncatedNorm
+#check RP.Solution.schurCoeffMap
+#check RP.Solution.schurMatrixTransport

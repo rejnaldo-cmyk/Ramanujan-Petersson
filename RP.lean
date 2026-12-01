@@ -18,3 +18,5 @@ import RP.HeckeChallenge
 import RP.HeckeSolution
 import RP.PaperExactChallenge
 import RP.PaperExactSolution
+import RP.SchurChallenge
+import RP.SchurSolution

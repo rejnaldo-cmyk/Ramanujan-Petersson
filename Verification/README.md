@@ -55,3 +55,7 @@ Run 46612975152 at f1c5319 passed both compilation and individual transitive axi
 ## Semantic audit and exact hypothesis adapter — 2026-12-01
 
 Run 46616467786 at 173c369 passed all 39 individual axiom checks. The semantic audit is archived in `SemanticAudit_2026-12-01.md`. The original RP-OP@4 dependency on RP-METRIC@4 is retained; `route_selection` in ledger.json records a distinct OR alternative using the Gelfand route. PaperExactChallenge and PaperExactSolution add a biconditional and a theorem with the manuscript's exact spectral hypotheses. Both remain candidates until successful compilation and individual axiom checks. No change to frozen manuscript, previous Challenge/Solution files, toolchain or CI policy. No L5 authorization.
+
+## Exact hypotheses replay and quantitative Schur core
+
+Run 46621043202 at 2885440 passed all 41 individual axiom checks. The exact-hypothesis Gelfand route is now LEAN-CHECKED in its named scope. The original metric route and manuscript L5 gates remain unchanged. SchurChallenge and SchurSolution introduce eight candidate statements: recursive noncommutative coefficients, matrix offset multiplication/support, top-term vanishing, exact truncation, binomial norm control and transport into a normed ring. The target envelope is the existing schurEnvelope with dimension k+1. The proof does not yet construct a unitary Schur basis from spectral hypotheses, verify the Hermitian operator norm of the diagonal part, or transfer both A and A inverse via that basis. No manuscript-level Schur certification is claimed.

@@ -17,7 +17,7 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The [thirty-nine declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786) passed compilation and transitive axiom audit at commit `173c369`, including `finiteDimensionalExtraction` and the conditional Hecke estimate. The [semantic audit](Verification/SemanticAudit_2026-12-01.md) distinguishes checked proof steps, conditional statements and alternative proofs from complete manuscript theorems. Two new [paper-exact statements](RP/PaperExactChallenge.lean) and [candidate proofs](RP/PaperExactSolution.lean) address the original spectral-radius hypotheses; their CI status is pending. The separate explicit Schur estimate, Hermitian metric existence, arithmetic realization and full Ramanujan–Petersson remain obligations.
+The [forty-one declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202) passed compilation and transitive axiom audit at commit `2885440`. `operatorialExtractionPaperExact` verifies the original spectral hypotheses and conclusion by the alternative Gelfand route. The new [Schur statements](RP/SchurChallenge.lean) and [candidate proofs](RP/SchurSolution.lean) target the exact noncommutative expansion, matrix offset support and binomial envelope. The orthonormal Schur basis adapter, Hermitian metric existence, arithmetic realization and full Ramanujan–Petersson remain separate obligations. The eight new candidates are pending. See the [semantic audit](Verification/SemanticAudit_2026-12-01.md).
 
 ## Local build
 Install Elan and Git, then run:

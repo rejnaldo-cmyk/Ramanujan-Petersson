@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "thirty_nine_scoped_declarations_checked_two_candidates_pending",
+  "formal_status": "forty_one_scoped_declarations_checked_eight_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -402,9 +402,13 @@
         "RP.Solution.operatorialExtractionPaperExact"
       ],
       "dependency_type": "AND",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "checked_subroute": "RP.Solution.finiteDimensionalExtraction",
-      "scope": "Alternative proof of same spectral conclusion; no Hermitian metric existence or quantitative Schur assertion"
+      "scope": "Alternative proof of same spectral conclusion; no Hermitian metric existence or quantitative Schur assertion",
+      "evidence": {
+        "commit": "2885440fbc05195e49d2f7b831957d605566f591",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202"
+      }
     }
   ],
   "formal_candidates": [
@@ -1209,22 +1213,120 @@
       "declaration": "RP.Solution.spectralRadiiIffUnimodular",
       "statement": "RP.Challenge.SpectralRadiiIffUnimodular",
       "scope": "Biconditional between manuscript spectral radius hypotheses and actual unimodular spectrum, including dimension zero",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
       "dependencies": [
         "RP.Solution.spectrumRadiusBound",
         "RP.Solution.inverseUnimodular"
-      ]
+      ],
+      "evidence": {
+        "commit": "2885440fbc05195e49d2f7b831957d605566f591",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202",
+        "job_id": 142550546068,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.operatorialExtractionPaperExact",
       "statement": "RP.Challenge.OperatorialExtractionPaperExact",
       "scope": "Exact manuscript spectral hypotheses and conclusion with arbitrary ambient complex norm, via alternative Gelfand route; not a proof of metric existence",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
       "dependencies": [
         "RP.Solution.spectralRadiiIffUnimodular",
         "RP.Solution.finiteDimensionalExtraction"
+      ],
+      "evidence": {
+        "commit": "2885440fbc05195e49d2f7b831957d605566f591",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202",
+        "job_id": 142550546068,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.matrixOffsetProduct",
+      "statement": "RP.Challenge.MatrixOffsetProduct",
+      "scope": "Matrix offset adds under multiplication",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.schurCoeffOffset",
+      "statement": "RP.Challenge.SchurCoeffOffset",
+      "scope": "Exact j-offset support of recursive ordered-word sum",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.matrixOffsetProduct"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.schurTopWordVanishes",
+      "statement": "RP.Challenge.SchurTopWordVanishes",
+      "scope": "Vanishing of the top omitted Y term in dimension k+1",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.matrixOffsetProduct",
+        "RP.Solution.schurCoeffOffset"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.schurTruncatedExpansion",
+      "statement": "RP.Challenge.SchurTruncatedExpansion",
+      "scope": "Noncommutative truncated expansion under the top-term identity",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.schurCoefficientNorm",
+      "statement": "RP.Challenge.SchurCoefficientNorm",
+      "scope": "Exact Pascal binomial norm bound for recursive coefficients",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.schurTruncatedNorm",
+      "statement": "RP.Challenge.SchurTruncatedNorm",
+      "scope": "Quantitative scalar envelope for powers in a normed ring with truncation",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.schurTruncatedExpansion",
+        "RP.Solution.schurCoefficientNorm"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.schurCoeffMap",
+      "statement": "RP.Challenge.SchurCoeffMap",
+      "scope": "Transport ordered-word coefficient through ring homomorphism",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.schurMatrixTransport",
+      "statement": "RP.Challenge.SchurMatrixTransport",
+      "scope": "Exact matrix Schur envelope conditional on triangular decomposition and norms in target algebra",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.schurTopWordVanishes",
+        "RP.Solution.schurCoeffMap",
+        "RP.Solution.schurTruncatedNorm"
       ]
     }
   ],
@@ -1246,7 +1348,7 @@
             "RP.Solution.operatorialExtractionPaperExact"
           ],
           "dependency_type": "AND",
-          "status": "pending"
+          "status": "LEAN-CHECKED"
         },
         {
           "id": "RP-OP-TRIANGULAR@4",
@@ -1266,7 +1368,7 @@
     "unresolved": [
       "D1: Hermitian metric existence",
       "D2: exact matrix Schur bound",
-      "D3: exact adapter candidate pending kernel",
+      "D3: exact adapter checked in run 46621043202",
       "D4: full finite positive matrix certificate",
       "D5: alternative route registered, integration/authorization pending"
     ]

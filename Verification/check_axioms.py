@@ -46,6 +46,14 @@ expected = [
     "RP.Solution.heckeRealWeightBound",
     "RP.Solution.spectralRadiiIffUnimodular",
     "RP.Solution.operatorialExtractionPaperExact",
+    "RP.Solution.matrixOffsetProduct",
+    "RP.Solution.schurCoeffOffset",
+    "RP.Solution.schurTopWordVanishes",
+    "RP.Solution.schurTruncatedExpansion",
+    "RP.Solution.schurCoefficientNorm",
+    "RP.Solution.schurTruncatedNorm",
+    "RP.Solution.schurCoeffMap",
+    "RP.Solution.schurMatrixTransport",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:
