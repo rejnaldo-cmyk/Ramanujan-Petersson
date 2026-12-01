@@ -1,0 +1,1507 @@
+{
+  "baseline": "v4",
+  "reference_date": "2026-11-29",
+  "formal_status": "forty_nine_scoped_declarations_checked_five_candidates_pending",
+  "L5_authorizations": [],
+  "nodes": [
+    {
+      "id": "RP-SCHUR@4",
+      "latex_label": "schur",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-METRIC@4",
+      "latex_label": "metric",
+      "dependencies": [
+        "RP-SCHUR@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-OP@4",
+      "latex_label": "op",
+      "dependencies": [
+        "RP-METRIC@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-FIN@4",
+      "latex_label": "finite",
+      "dependencies": [
+        "RP-SCHUR@4",
+        "RP-METRIC@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-VAR@4",
+      "latex_label": "var",
+      "dependencies": [
+        "RP-METRIC@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-LEVEL@4",
+      "latex_label": "levelcompat",
+      "dependencies": [
+        "IMP-COMP",
+        "IMP-CONG"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-T@4",
+      "latex_label": "main",
+      "dependencies": [
+        "RP-LEVEL@4",
+        "IMP-COMP",
+        "IMP-CONG",
+        "IMP-PURE",
+        "RP-OP@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-COH-FIN@4",
+      "latex_label": "cohomfinite",
+      "dependencies": [
+        "RP-FIN@4",
+        "RP-LEVEL@4",
+        "IMP-COMP",
+        "IMP-CONG",
+        "IMP-PURE"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-FEJER@4",
+      "latex_label": "fejer",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-RADIUS@4",
+      "latex_label": "radius",
+      "dependencies": [
+        "RP-FEJER@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-EXTERIOR@4",
+      "latex_label": "exterior",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-W@4",
+      "latex_label": "wasserstein",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-CHEB@4",
+      "latex_label": "cheb",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-GRAM@4",
+      "latex_label": "gram",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-MOMENTGRAM@4",
+      "latex_label": "momentgram",
+      "dependencies": [
+        "RP-GRAM@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-MAASS@4",
+      "latex_label": "maass",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-SIGNED@4",
+      "latex_label": "signedgrowth",
+      "dependencies": [],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    },
+    {
+      "id": "RP-RES@4",
+      "latex_label": "resolvent",
+      "dependencies": [
+        "RP-SIGNED@4"
+      ],
+      "dependency_type": "AND",
+      "status": "text_candidate",
+      "gates": {
+        "V1": "pending",
+        "V2": "pending",
+        "V3": "pending",
+        "V4": "pending",
+        "V5": "pending",
+        "V6": "pending",
+        "V7": "pending",
+        "V8": "pending",
+        "V9": "pending"
+      }
+    }
+  ],
+  "imports": [
+    {
+      "id": "IMP-COMP",
+      "reference": "Deligne 1969 §§2–4",
+      "status": "external_import_pending_formalization"
+    },
+    {
+      "id": "IMP-CONG",
+      "reference": "Deligne 1969 4.8–4.9",
+      "status": "external_import_pending_formalization"
+    },
+    {
+      "id": "IMP-PURE",
+      "reference": "Deligne 1980 3.3.6 and 3.7.1",
+      "status": "external_import_pending_formalization"
+    }
+  ],
+  "alternative_routes": [
+    {
+      "target": "RP-OP@4",
+      "route": "simultaneous triangularization, manuscript Remark 2.4",
+      "status": "text_candidate"
+    },
+    {
+      "target": "RP-T@4",
+      "route": "trace certificate, manuscript §4.1",
+      "requires": [
+        "IMP-COMP",
+        "IMP-CONG",
+        "IMP-PURE",
+        "RP-LEVEL@4",
+        "RP-RADIUS@4"
+      ],
+      "status": "text_candidate"
+    },
+    {
+      "id": "RP-OP-GELFAND@1",
+      "target": "RP-OP@4",
+      "route": "Finite cyclic energy and Gelfand's formula; original hypA supplied by exact spectral adapter",
+      "requires": [
+        "RP.Solution.operatorialExtractionPaperExact"
+      ],
+      "dependency_type": "AND",
+      "status": "LEAN-CHECKED",
+      "checked_subroute": "RP.Solution.finiteDimensionalExtraction",
+      "scope": "Alternative proof of same spectral conclusion; no Hermitian metric existence or quantitative Schur assertion",
+      "evidence": {
+        "commit": "2885440fbc05195e49d2f7b831957d605566f591",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202"
+      }
+    }
+  ],
+  "formal_candidates": [
+    {
+      "declaration": "RP.Solution.scalarBound",
+      "scope": "Scalar component of Remark 2.4 only",
+      "statement": "RP.Challenge.ScalarBound",
+      "status": "LEAN-CHECKED",
+      "evidence": {
+        "commit": "9e743033e6dd0543ae5c819ed9959d9ac3482e28",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46463176179",
+        "job_id": 142004623693,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.eigenvalueCancellation",
+      "scope": "Positive eigenvector norm cancellation in operatorial extraction only",
+      "statement": "RP.Challenge.EigenvalueCancellation",
+      "status": "LEAN-CHECKED",
+      "evidence": {
+        "commit": "9e743033e6dd0543ae5c819ed9959d9ac3482e28",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46463176179",
+        "job_id": 142004623693,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.limitRemoval",
+      "scope": "Removal of b > 1 in operatorial extraction only",
+      "statement": "RP.Challenge.LimitRemoval",
+      "status": "LEAN-CHECKED",
+      "evidence": {
+        "commit": "9e743033e6dd0543ae5c819ed9959d9ac3482e28",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46463176179",
+        "job_id": 142004623693,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.gaugeEigenvalueBound",
+      "statement": "RP.Challenge.GaugeEigenvalueBound",
+      "scope": "Fixed-parameter eigenpair extraction, assuming an adapted positive gauge",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.eigenvalueCancellation"
+      ],
+      "evidence": {
+        "commit": "bd10029257b291663dfa65df36ddba1ac9a33de7",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46468583747",
+        "job_id": 142023926519,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.metricEigenvalueBound",
+      "statement": "RP.Challenge.MetricEigenvalueBound",
+      "scope": "Eigenpair extraction conditional on existence of adapted gauges for every b>1; no proof of that existence",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.gaugeEigenvalueBound",
+        "RP.Solution.limitRemoval"
+      ],
+      "evidence": {
+        "commit": "bd10029257b291663dfa65df36ddba1ac9a33de7",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46468583747",
+        "job_id": 142023926519,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.windowForward",
+      "statement": "RP.Challenge.WindowForward",
+      "scope": "Generic forward shift of a finite nonnegative weighted window",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.windowBackward",
+      "statement": "RP.Challenge.WindowBackward",
+      "scope": "Generic backward shift of a finite nonnegative weighted window",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.weightAdjacency",
+      "statement": "RP.Challenge.WeightAdjacency",
+      "scope": "Adjacent weight ratios of the actual centered geometric weights",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.energyCenter",
+      "statement": "RP.Challenge.EnergyCenter",
+      "scope": "Central term lower bound for the actual finite bilateral sum",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.energyShifts",
+      "statement": "RP.Challenge.EnergyShifts",
+      "scope": "Both exact finite bilateral shifts, scaled by r=b^-2; abstract nonnegative real orbit data",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.windowForward",
+        "RP.Solution.windowBackward",
+        "RP.Solution.weightAdjacency"
+      ],
+      "evidence": {
+        "commit": "3b6a835b1edc8dfc11a0d4e8862fff37c0288ccd",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46479340524",
+        "job_id": 142062095747,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitShift",
+      "statement": "RP.Challenge.OrbitShift",
+      "scope": "Reindexing the actual integer powers of an invertible complex linear map",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitCenter",
+      "statement": "RP.Challenge.OrbitCenter",
+      "scope": "Actual orbit energy dominates the squared norm",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.energyCenter"
+      ],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitInvariant",
+      "statement": "RP.Challenge.OrbitInvariant",
+      "scope": "Invariance of finite orbit energy under a commuting norm-preserving automorphism",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitHomogeneity",
+      "statement": "RP.Challenge.OrbitHomogeneity",
+      "scope": "Complex scalar homogeneity of finite orbit energy",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitAddBound",
+      "statement": "RP.Challenge.OrbitAddBound",
+      "scope": "Squared two-vector triangle estimate for the actual orbit energy",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitFiniteBound",
+      "statement": "RP.Challenge.OrbitFiniteBound",
+      "scope": "Squared finite eigenpair bound with supplied invariant reference norm and boundary squared-power bound; Schur growth not asserted",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitShift",
+        "RP.Solution.orbitCenter",
+        "RP.Solution.orbitInvariant",
+        "RP.Solution.orbitHomogeneity",
+        "RP.Solution.orbitAddBound",
+        "RP.Solution.energyShifts"
+      ],
+      "evidence": {
+        "commit": "2f337b1917c96710e38426580ad06afa56453064",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46495124139",
+        "job_id": 142117839848,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.polynomialTail",
+      "statement": "RP.Challenge.PolynomialTail",
+      "scope": "Geometric times polynomial tail decay using Mathlib v4.19.0",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitLimitBound",
+      "statement": "RP.Challenge.OrbitLimitBound",
+      "scope": "Two-stage limit from finite eigenpair bound with supplied vanishing boundary tails and invariant reference norm",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitFiniteBound",
+        "RP.Solution.limitRemoval"
+      ],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitPolynomialBound",
+      "statement": "RP.Challenge.OrbitPolynomialBound",
+      "scope": "Eigenpair bound from polynomially bounded squared boundary powers",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitLimitBound",
+        "RP.Solution.polynomialTail"
+      ],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurEnvelopePolynomial",
+      "statement": "RP.Challenge.SchurEnvelopePolynomial",
+      "scope": "Polynomial majorant of the exact scalar binomial Schur envelope, not matrix growth",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitSchurBound",
+      "statement": "RP.Challenge.OrbitSchurBound",
+      "scope": "Eigenpair bound from supplied exact Schur boundary estimates and invariant reference norm",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitPolynomialBound",
+        "RP.Solution.schurEnvelopePolynomial"
+      ],
+      "evidence": {
+        "commit": "ffaf0544b5ffff1df50682d224e7446287cb818c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46496442196",
+        "job_id": 142122512381,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.cyclicInvariant",
+      "statement": "RP.Challenge.CyclicInvariant",
+      "scope": "Cyclic sum invariance under finite order, arbitrary real-valued function",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.cyclicCenter",
+      "statement": "RP.Challenge.CyclicCenter",
+      "scope": "Cyclic sum central term lower bound",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.cyclicLiftBound",
+      "statement": "RP.Challenge.CyclicLiftBound",
+      "scope": "Transfer of a pointwise inequality through finite cyclic averaging",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.orbitStepBounds",
+      "statement": "RP.Challenge.OrbitStepBounds",
+      "scope": "Direct and inverse orbit-energy steps assuming squared boundary bounds",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.orbitCenter",
+        "RP.Solution.energyShifts",
+        "RP.Solution.orbitShift"
+      ],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.cyclicFiniteBound",
+      "statement": "RP.Challenge.CyclicFiniteBound",
+      "scope": "Finite eigenpair bound using finite order D, not a D-invariant norm",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.cyclicInvariant",
+        "RP.Solution.cyclicCenter",
+        "RP.Solution.cyclicLiftBound",
+        "RP.Solution.orbitStepBounds",
+        "RP.Solution.orbitCenter",
+        "RP.Solution.orbitHomogeneity",
+        "RP.Solution.orbitAddBound"
+      ],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.cyclicSchurBound",
+      "statement": "RP.Challenge.CyclicSchurBound",
+      "scope": "Asymptotic eigenpair bound using finite order D and supplied matrix Schur estimates",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-FIN@4",
+      "dependencies": [
+        "RP.Solution.cyclicFiniteBound",
+        "RP.Solution.schurEnvelopePolynomial",
+        "RP.Solution.polynomialTail",
+        "RP.Solution.limitRemoval"
+      ],
+      "evidence": {
+        "commit": "a85464ac196e3ccbb5c4cfffb3039ca4f5799ddf",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46505018847",
+        "job_id": 142152840416,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.gelfandPowerBound",
+      "statement": "RP.Challenge.GelfandPowerBound",
+      "scope": "Eventual exponential power bound from Mathlib Gelfand formula in a complex Banach algebra",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.continuousPowerBridge",
+      "statement": "RP.Challenge.ContinuousPowerBridge",
+      "scope": "Pointwise identification of powers of a continuous representative and a linear automorphism",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.gelfandBoundaryBound",
+      "statement": "RP.Challenge.GelfandBoundaryBound",
+      "scope": "Eventual common squared boundary bounds from spectral radii of the continuous representatives",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.gelfandPowerBound",
+        "RP.Solution.continuousPowerBridge"
+      ],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.cyclicGelfandBound",
+      "statement": "RP.Challenge.CyclicGelfandBound",
+      "scope": "Eigenpair bound from Gelfand growth and finite cyclic energy; Banach space, continuous representatives explicit, no Schur or invariant-norm hypothesis",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.gelfandBoundaryBound",
+        "RP.Solution.cyclicFiniteBound",
+        "RP.Solution.limitRemoval"
+      ],
+      "evidence": {
+        "commit": "26bb61873194ecc06d555fee4f80f4d9780c9a17",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223",
+        "job_id": 142167948753,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.spectrumRadiusBound",
+      "statement": "RP.Challenge.SpectrumRadiusBound",
+      "scope": "Pointwise spectral radius bound in a complex algebra",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46612975152",
+        "job_id": 142522647320,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.inverseUnimodular",
+      "statement": "RP.Challenge.InverseUnimodular",
+      "scope": "Inverse spectrum unimodular in finite dimensions",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46612975152",
+        "job_id": 142522647320,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.finiteDimensionalExtraction",
+      "statement": "RP.Challenge.FiniteDimensionalExtraction",
+      "scope": "Actual algebraic spectral radius of A+D A^-1 in finite dimensions via Gelfand and cyclic energy; not the explicit Schur estimate or Hermitian metric existence",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.spectrumRadiusBound",
+        "RP.Solution.inverseUnimodular",
+        "RP.Solution.cyclicGelfandBound"
+      ],
+      "evidence": {
+        "commit": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46612975152",
+        "job_id": 142522647320,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.scaleAutomorphism",
+      "statement": "RP.Challenge.ScaleAutomorphism",
+      "scope": "Construct scalar-normalized automorphism and actual inverse",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-T@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.congruenceInverse",
+      "statement": "RP.Challenge.CongruenceInverse",
+      "scope": "Deduce V=s²F⁻¹ from the first congruence relation",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-T@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.normalizedPurity",
+      "statement": "RP.Challenge.NormalizedPurity",
+      "scope": "Deduce unimodular normalized spectrum from supplied purity",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-T@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.heckeFromCongruence",
+      "statement": "RP.Challenge.HeckeFromCongruence",
+      "scope": "Conditional Hecke eigenvalue bound from explicit linear algebra hypotheses; no arithmetic imports asserted",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-T@4",
+      "dependencies": [
+        "RP.Solution.scaleAutomorphism",
+        "RP.Solution.congruenceInverse",
+        "RP.Solution.normalizedPurity",
+        "RP.Solution.finiteDimensionalExtraction"
+      ],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.heckeRealWeightBound",
+      "statement": "RP.Challenge.HeckeRealWeightBound",
+      "scope": "Specialize the conditional Hecke estimate to the positive real Frobenius weight",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-T@4",
+      "dependencies": [
+        "RP.Solution.heckeFromCongruence"
+      ],
+      "evidence": {
+        "commit": "173c36944fbf8c6033865e4a928ceca93f460080",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46616467786",
+        "job_id": 142534749380,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.spectralRadiiIffUnimodular",
+      "statement": "RP.Challenge.SpectralRadiiIffUnimodular",
+      "scope": "Biconditional between manuscript spectral radius hypotheses and actual unimodular spectrum, including dimension zero",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.spectrumRadiusBound",
+        "RP.Solution.inverseUnimodular"
+      ],
+      "evidence": {
+        "commit": "2885440fbc05195e49d2f7b831957d605566f591",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202",
+        "job_id": 142550546068,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.operatorialExtractionPaperExact",
+      "statement": "RP.Challenge.OperatorialExtractionPaperExact",
+      "scope": "Exact manuscript spectral hypotheses and conclusion with arbitrary ambient complex norm, via alternative Gelfand route; not a proof of metric existence",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-OP@4",
+      "dependencies": [
+        "RP.Solution.spectralRadiiIffUnimodular",
+        "RP.Solution.finiteDimensionalExtraction"
+      ],
+      "evidence": {
+        "commit": "2885440fbc05195e49d2f7b831957d605566f591",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202",
+        "job_id": 142550546068,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.matrixOffsetProduct",
+      "statement": "RP.Challenge.MatrixOffsetProduct",
+      "scope": "Matrix offset adds under multiplication",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurCoeffOffset",
+      "statement": "RP.Challenge.SchurCoeffOffset",
+      "scope": "Exact j-offset support of recursive ordered-word sum",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.matrixOffsetProduct"
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurTopWordVanishes",
+      "statement": "RP.Challenge.SchurTopWordVanishes",
+      "scope": "Vanishing of the top omitted Y term in dimension k+1",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.matrixOffsetProduct",
+        "RP.Solution.schurCoeffOffset"
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurTruncatedExpansion",
+      "statement": "RP.Challenge.SchurTruncatedExpansion",
+      "scope": "Noncommutative truncated expansion under the top-term identity",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurCoefficientNorm",
+      "statement": "RP.Challenge.SchurCoefficientNorm",
+      "scope": "Exact Pascal binomial norm bound for recursive coefficients",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurTruncatedNorm",
+      "statement": "RP.Challenge.SchurTruncatedNorm",
+      "scope": "Quantitative scalar envelope for powers in a normed ring with truncation",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.schurTruncatedExpansion",
+        "RP.Solution.schurCoefficientNorm"
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurCoeffMap",
+      "statement": "RP.Challenge.SchurCoeffMap",
+      "scope": "Transport ordered-word coefficient through ring homomorphism",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.schurMatrixTransport",
+      "statement": "RP.Challenge.SchurMatrixTransport",
+      "scope": "Exact matrix Schur envelope conditional on triangular decomposition and norms in target algebra",
+      "status": "LEAN-CHECKED",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.schurTopWordVanishes",
+        "RP.Solution.schurCoeffMap",
+        "RP.Solution.schurTruncatedNorm"
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.gramSchmidtFlag",
+      "statement": "RP.Challenge.GramSchmidtFlag",
+      "scope": "Gram-Schmidt preserves ordered basis initial spans, given basis and dimension identity; does not construct an invariant flag",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.triangularDiagonalSpectrum",
+      "statement": "RP.Challenge.TriangularDiagonalSpectrum",
+      "scope": "Actual spectral membership of every upper triangular diagonal scalar",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.triangularRemainder",
+      "statement": "RP.Challenge.TriangularRemainder",
+      "scope": "Strict upper triangular remainder after subtracting diagonal",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orthonormalDiagonalNorm",
+      "statement": "RP.Challenge.OrthonormalDiagonalNorm",
+      "scope": "Operator norm bound for diagonal map in actual orthonormal coordinates; not elementwise matrix norm",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orthonormalSchurBound",
+      "statement": "RP.Challenge.OrthonormalSchurBound",
+      "scope": "Exact one-sided Schur power estimate given an orthonormal upper triangular representation and unimodular spectrum",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.triangularDiagonalSpectrum",
+        "RP.Solution.triangularRemainder",
+        "RP.Solution.orthonormalDiagonalNorm",
+        "RP.Solution.schurMatrixTransport"
+      ]
+    }
+  ],
+  "route_selection": {
+    "RP-OP@4": {
+      "type": "OR",
+      "routes": [
+        {
+          "id": "RP-OP-ORIGINAL@4",
+          "requires": [
+            "RP-METRIC@4"
+          ],
+          "dependency_type": "AND",
+          "status": "text_candidate"
+        },
+        {
+          "id": "RP-OP-GELFAND@1",
+          "requires": [
+            "RP.Solution.operatorialExtractionPaperExact"
+          ],
+          "dependency_type": "AND",
+          "status": "LEAN-CHECKED"
+        },
+        {
+          "id": "RP-OP-TRIANGULAR@4",
+          "route": "simultaneous triangularization, manuscript Remark 2.4",
+          "status": "text_candidate"
+        }
+      ],
+      "note": "Original node's dependencies and gates are preserved; alternative route is explicit and not an L5 authorization."
+    }
+  },
+  "semantic_audit": {
+    "date": "2026-12-01",
+    "baseline": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+    "hecke_baseline": "173c36944fbf8c6033865e4a928ceca93f460080",
+    "report": "Verification/SemanticAudit_2026-12-01.md",
+    "reviewed_declarations": 39,
+    "unresolved": [
+      "D1: Hermitian metric existence",
+      "D2: exact matrix Schur bound",
+      "D3: exact adapter checked in run 46621043202",
+      "D4: full finite positive matrix certificate",
+      "D5: alternative route registered, integration/authorization pending"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+name: Mathematical verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  manuscript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check frozen manuscript hashes
+        run: sha256sum -c Manuscript/SHA256SUMS
+      - name: Install TeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-fonts-recommended lmodern
+      - name: Compile LaTeX
+        working-directory: Manuscript/v4
+        run: |
+          mkdir -p /tmp/rp-tex
+          pdflatex -interaction=nonstopmode -halt-on-error -output-directory=/tmp/rp-tex paper.tex
+          pdflatex -interaction=nonstopmode -halt-on-error -output-directory=/tmp/rp-tex paper.tex
+          if grep -E 'undefined references|undefined citations|Citation .* undefined|Reference .* undefined' /tmp/rp-tex/paper.log; then exit 1; fi
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: true
+      - name: Compile all candidate declarations
+        run: lake build
+      - name: Print and check transitive axioms
+        shell: bash
+        run: |
+          set -o pipefail
+          lake env lean Verification/Audit.lean | tee verification-axioms.txt
+          python3 Verification/check_axioms.py verification-axioms.txt
