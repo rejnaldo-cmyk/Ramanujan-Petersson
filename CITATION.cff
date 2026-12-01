@@ -26,5 +26,7 @@ preferred-citation:
       given-names: "Rejnaldo"
       affiliation: "Independent Researcher"
   year: 2026
+  # Intended manuscript version; compare against the published Zenodo metadata.
   version: "4.1"
-  url: "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/tree/publication/zenodo-v4/Manuscript/v4.1"
+  doi: "10.5281/zenodo.24695202"
+  url: "https://doi.org/10.5281/zenodo.24695202"
