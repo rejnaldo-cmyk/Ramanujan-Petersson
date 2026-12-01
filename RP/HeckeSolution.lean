@@ -89,8 +89,12 @@ theorem heckeFromCongruence : HeckeFromCongruence.{u} := by
     le_iSup₂ (α := ENNReal) (s⁻¹ * a) hspec
   have htwo : ENNReal.ofReal 2 = 2 := by norm_num
   have hh : ENNReal.ofReal ‖s⁻¹ * a‖ ≤ ENNReal.ofReal 2 := by
-    rw [← ENNReal.coe_nnreal_eq, htwo]
-    exact hle.trans hr
+    calc
+      ENNReal.ofReal ‖s⁻¹ * a‖ = (↑‖s⁻¹ * a‖₊ : ENNReal) :=
+        (ENNReal.coe_nnreal_eq ‖s⁻¹ * a‖₊).symm
+      _ ≤ spectralRadius ℂ H := hle
+      _ ≤ 2 := hr
+      _ = ENNReal.ofReal 2 := htwo.symm
   have hbound := (ENNReal.ofReal_le_ofReal_iff (by norm_num : (0 : ℝ) ≤ 2)).mp hh
   have ha : a = s * (s⁻¹ * a) := by rw [← mul_assoc, mul_inv_cancel₀ hs, one_mul]
   calc

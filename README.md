@@ -17,7 +17,7 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The [thirty-one initial declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46509289223) passed compilation and the transitive axiom audit at commit `26bb618`. The Gelfand modules prove the eigenpair bound under the spectral-radius assumptions on continuous representatives. The new [spectral statements](RP/SpectralChallenge.lean) and [candidate proofs](RP/SpectralSolution.lean) target the actual finite-dimensional algebraic spectral radius from unimodularity and finite order, using the canonical algebra equivalence between linear and continuous linear endomorphisms. CI is pending. The separate explicit Schur estimate, Hermitian metric existence theorem, arithmetic realization and full Ramanujan–Petersson remain obligations.
+The [thirty-four declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46612975152) passed compilation and transitive axiom audit at commit `f1c5319`, including `finiteDimensionalExtraction`, the finite-dimensional algebraic spectral-radius bound via cyclic energy and Gelfand's formula. The separate explicit Schur estimate, Hermitian metric existence theorem, arithmetic realization and full Ramanujan–Petersson remain obligations.
 
 ## Local build
 Install Elan and Git, then run:
@@ -30,4 +30,4 @@ For the manuscript, run `pdflatex -interaction=nonstopmode -halt-on-error paper.
 
 ### Conditional arithmetic normalization
 
-The new [Hecke statements](RP/HeckeChallenge.lean) and [candidate proofs](RP/HeckeSolution.lean) formalize the algebraic deduction from the supplied congruence and purity identities to the Hecke bound at a positive real weight. They depend on the pending finite-dimensional spectral adapter. The modular forms, cohomological realization, comparison, congruence and purity themselves are NOT formalized by these statements. Run 46612975152 is the separate verification of the spectral repair; no new LEAN-CHECKED claims are made here.
+The new [Hecke statements](RP/HeckeChallenge.lean) and [candidate proofs](RP/HeckeSolution.lean) formalize the algebraic deduction from the supplied congruence and purity identities to the Hecke bound at a positive real weight. They depend on the checked finite-dimensional spectral adapter. The modular forms, cohomological realization, comparison, congruence and purity themselves are NOT formalized by these statements. Run 46613570538 failed on the conversion from the complex norm to ENNReal in `HeckeSolution.lean`; the conversion has been replaced by an explicit typed equality chain. The five Hecke candidates remain pending until a successful build and audit.

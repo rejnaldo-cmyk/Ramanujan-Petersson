@@ -47,3 +47,7 @@ The Gelfand modules passed compilation and axiom audit in run 46509289223 at com
 ## Conditional Hecke normalization
 
 The manuscript v4, subsection Completion by bilateral energy, uses F V = r² I, T = F + D V, finite order and commutation of D, purity at r and an eigenpair for T. HeckeChallenge and HeckeSolution split the algebraic normalization into five explicit candidate propositions. They do not prove the geometric or arithmetic hypotheses. All five are pending and depend where indicated on the finite-dimensional spectral adapter, whose repair is separately being checked in run 46612975152. No L5 authorization is made.
+
+## Replay of spectral adapter and Hecke repair
+
+Run 46612975152 at f1c5319 passed both compilation and individual transitive axiom checks for all 34 declarations; the ledger now records the three spectral-adapter declarations as LEAN-CHECKED. Run 46613570538 at c1f4ca6 failed at HeckeSolution.lean line 92 (rewrite did not match ENNReal.ofReal of a norm). The repair uses an explicitly typed application of ENNReal.coe_nnreal_eq and transitivity, without changing challenge statements or CI policy. The five Hecke declarations remain pending. No new L5 authorization.

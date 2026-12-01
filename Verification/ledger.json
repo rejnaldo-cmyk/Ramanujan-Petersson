@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "thirty_one_scoped_declarations_checked_eight_candidates_pending",
+  "formal_status": "thirty_four_scoped_declarations_checked_five_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -1034,29 +1034,62 @@
       "declaration": "RP.Solution.spectrumRadiusBound",
       "statement": "RP.Challenge.SpectrumRadiusBound",
       "scope": "Pointwise spectral radius bound in a complex algebra",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46612975152",
+        "job_id": 142522647320,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.inverseUnimodular",
       "statement": "RP.Challenge.InverseUnimodular",
       "scope": "Inverse spectrum unimodular in finite dimensions",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46612975152",
+        "job_id": 142522647320,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.finiteDimensionalExtraction",
       "statement": "RP.Challenge.FiniteDimensionalExtraction",
       "scope": "Actual algebraic spectral radius of A+D A^-1 in finite dimensions via Gelfand and cyclic energy; not the explicit Schur estimate or Hermitian metric existence",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-OP@4",
       "dependencies": [
         "RP.Solution.spectrumRadiusBound",
         "RP.Solution.inverseUnimodular",
         "RP.Solution.cyclicGelfandBound"
-      ]
+      ],
+      "evidence": {
+        "commit": "f1c53199a552041dd75cfe23abf0e04dedff2034",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46612975152",
+        "job_id": 142522647320,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.scaleAutomorphism",
