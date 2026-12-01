@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "thirty_one_scoped_declarations_checked_three_new_candidates_pending",
+  "formal_status": "thirty_one_scoped_declarations_checked_eight_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -1056,6 +1056,53 @@
         "RP.Solution.spectrumRadiusBound",
         "RP.Solution.inverseUnimodular",
         "RP.Solution.cyclicGelfandBound"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.scaleAutomorphism",
+      "statement": "RP.Challenge.ScaleAutomorphism",
+      "scope": "Construct scalar-normalized automorphism and actual inverse",
+      "status": "pending",
+      "manuscript_node": "RP-T@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.congruenceInverse",
+      "statement": "RP.Challenge.CongruenceInverse",
+      "scope": "Deduce V=s²F⁻¹ from the first congruence relation",
+      "status": "pending",
+      "manuscript_node": "RP-T@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.normalizedPurity",
+      "statement": "RP.Challenge.NormalizedPurity",
+      "scope": "Deduce unimodular normalized spectrum from supplied purity",
+      "status": "pending",
+      "manuscript_node": "RP-T@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.heckeFromCongruence",
+      "statement": "RP.Challenge.HeckeFromCongruence",
+      "scope": "Conditional Hecke eigenvalue bound from explicit linear algebra hypotheses; no arithmetic imports asserted",
+      "status": "pending",
+      "manuscript_node": "RP-T@4",
+      "dependencies": [
+        "RP.Solution.scaleAutomorphism",
+        "RP.Solution.congruenceInverse",
+        "RP.Solution.normalizedPurity",
+        "RP.Solution.finiteDimensionalExtraction"
+      ]
+    },
+    {
+      "declaration": "RP.Solution.heckeRealWeightBound",
+      "statement": "RP.Challenge.HeckeRealWeightBound",
+      "scope": "Specialize the conditional Hecke estimate to the positive real Frobenius weight",
+      "status": "pending",
+      "manuscript_node": "RP-T@4",
+      "dependencies": [
+        "RP.Solution.heckeFromCongruence"
       ]
     }
   ]

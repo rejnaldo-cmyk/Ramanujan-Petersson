@@ -14,3 +14,5 @@ import RP.GelfandChallenge
 import RP.GelfandSolution
 import RP.SpectralChallenge
 import RP.SpectralSolution
+import RP.HeckeChallenge
+import RP.HeckeSolution

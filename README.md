@@ -27,3 +27,7 @@ lake build
 lake env lean Verification/Audit.lean
 ```
 For the manuscript, run `pdflatex -interaction=nonstopmode -halt-on-error paper.tex` twice from `Manuscript/v4`.
+
+### Conditional arithmetic normalization
+
+The new [Hecke statements](RP/HeckeChallenge.lean) and [candidate proofs](RP/HeckeSolution.lean) formalize the algebraic deduction from the supplied congruence and purity identities to the Hecke bound at a positive real weight. They depend on the pending finite-dimensional spectral adapter. The modular forms, cohomological realization, comparison, congruence and purity themselves are NOT formalized by these statements. Run 46612975152 is the separate verification of the spectral repair; no new LEAN-CHECKED claims are made here.

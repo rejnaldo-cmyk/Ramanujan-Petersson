@@ -39,6 +39,11 @@ expected = [
     "RP.Solution.spectrumRadiusBound",
     "RP.Solution.inverseUnimodular",
     "RP.Solution.finiteDimensionalExtraction",
+    "RP.Solution.scaleAutomorphism",
+    "RP.Solution.congruenceInverse",
+    "RP.Solution.normalizedPurity",
+    "RP.Solution.heckeFromCongruence",
+    "RP.Solution.heckeRealWeightBound",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:

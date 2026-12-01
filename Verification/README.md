@@ -43,3 +43,7 @@ CyclicChallenge and CyclicSolution passed compilation and axiom audit in run 465
 ## Finite-dimensional spectral adapter
 
 The Gelfand modules passed compilation and axiom audit in run 46509289223 at commit 26bb618. SpectralChallenge and SpectralSolution add three candidates to bridge the actual algebraic spectrum with continuous endomorphisms and derive unimodularity of the inverse. The final candidate is a finite-dimensional spectral-radius statement, not merely an eigenpair assertion. It uses `Module.End.toContinuousLinearMap`, `AlgEquiv.spectrum_eq`, `FiniteDimensional.complete` and `Module.End.hasEigenvalue_iff_mem_spectrum` from Mathlib v4.19.0. No equality of radii to one is assumed in dimension zero. No new L5 authorization is made.
+
+## Conditional Hecke normalization
+
+The manuscript v4, subsection Completion by bilateral energy, uses F V = r² I, T = F + D V, finite order and commutation of D, purity at r and an eigenpair for T. HeckeChallenge and HeckeSolution split the algebraic normalization into five explicit candidate propositions. They do not prove the geometric or arithmetic hypotheses. All five are pending and depend where indicated on the finite-dimensional spectral adapter, whose repair is separately being checked in run 46612975152. No L5 authorization is made.

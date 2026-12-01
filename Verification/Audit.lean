@@ -83,3 +83,15 @@ import RP
 #check RP.Solution.spectrumRadiusBound
 #check RP.Solution.inverseUnimodular
 #check RP.Solution.finiteDimensionalExtraction
+
+#print axioms RP.Solution.scaleAutomorphism
+#print axioms RP.Solution.congruenceInverse
+#print axioms RP.Solution.normalizedPurity
+#print axioms RP.Solution.heckeFromCongruence
+#print axioms RP.Solution.heckeRealWeightBound
+
+#check RP.Solution.scaleAutomorphism
+#check RP.Solution.congruenceInverse
+#check RP.Solution.normalizedPurity
+#check RP.Solution.heckeFromCongruence
+#check RP.Solution.heckeRealWeightBound
