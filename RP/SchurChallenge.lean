@@ -16,7 +16,7 @@ def schurCoeff {R : Type u} [Ring R] (X Y : R) : ℕ → ℕ → R
 
 /-- Support at offset at least j, using natural indices to avoid truncated subtraction. -/
 def matrixOffset {d : ℕ} (j : ℕ) (M : Matrix (Fin d) (Fin d) ℂ) : Prop :=
-  ∀ a b, (b : ℕ) < (a : ℕ) + j → M a b = 0
+  ∀ a b : Fin d, b.val < a.val + j → M a b = 0
 
 def MatrixOffsetProduct : Prop :=
   ∀ (d p q : ℕ) (X Y : Matrix (Fin d) (Fin d) ℂ),
