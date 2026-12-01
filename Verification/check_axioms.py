@@ -54,6 +54,11 @@ expected = [
     "RP.Solution.schurTruncatedNorm",
     "RP.Solution.schurCoeffMap",
     "RP.Solution.schurMatrixTransport",
+    "RP.Solution.gramSchmidtFlag",
+    "RP.Solution.triangularDiagonalSpectrum",
+    "RP.Solution.triangularRemainder",
+    "RP.Solution.orthonormalDiagonalNorm",
+    "RP.Solution.orthonormalSchurBound",
 ]
 report = Path(sys.argv[1]).read_text(encoding="utf-8")
 for name in expected:

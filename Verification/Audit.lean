@@ -119,3 +119,15 @@ import RP
 #check RP.Solution.schurTruncatedNorm
 #check RP.Solution.schurCoeffMap
 #check RP.Solution.schurMatrixTransport
+
+#print axioms RP.Solution.gramSchmidtFlag
+#print axioms RP.Solution.triangularDiagonalSpectrum
+#print axioms RP.Solution.triangularRemainder
+#print axioms RP.Solution.orthonormalDiagonalNorm
+#print axioms RP.Solution.orthonormalSchurBound
+
+#check RP.Solution.gramSchmidtFlag
+#check RP.Solution.triangularDiagonalSpectrum
+#check RP.Solution.triangularRemainder
+#check RP.Solution.orthonormalDiagonalNorm
+#check RP.Solution.orthonormalSchurBound

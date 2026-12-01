@@ -17,7 +17,7 @@ The original root PDFs are retained to preserve existing links.
 - [Verification protocol](Verification/README.md)
 - [CI configuration](.github/workflows/verify.yml)
 
-The [forty-one declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46621043202) passed compilation and transitive axiom audit at commit `2885440`. `operatorialExtractionPaperExact` verifies the original spectral hypotheses and conclusion by the alternative Gelfand route. The new [Schur statements](RP/SchurChallenge.lean) and [candidate proofs](RP/SchurSolution.lean) target the exact noncommutative expansion, matrix offset support and binomial envelope. The orthonormal Schur basis adapter, Hermitian metric existence, arithmetic realization and full Ramanujan–Petersson remain separate obligations. The eight new candidates are pending. See the [semantic audit](Verification/SemanticAudit_2026-12-01.md).
+The [forty-nine declarations](https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845) passed compilation and transitive axiom audit at commit `dcf1762`, including the exact operator theorem and the noncommutative quantitative Schur core. The new [orthonormal-basis statements](RP/SchurBasisChallenge.lean) and [candidate proofs](RP/SchurBasisSolution.lean) target Gram–Schmidt initial spans, triangular diagonal spectral membership and the actual Hilbert-space operator norm bound. The five candidates remain pending. Existence of an invariant complete flag, its transfer to an orthonormal triangular representation, the final two-sided Schur theorem, metric existence and arithmetic realization remain obligations.
 
 ## Local build
 Install Elan and Git, then run:

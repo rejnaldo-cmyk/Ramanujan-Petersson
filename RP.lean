@@ -20,3 +20,5 @@ import RP.PaperExactChallenge
 import RP.PaperExactSolution
 import RP.SchurChallenge
 import RP.SchurSolution
+import RP.SchurBasisChallenge
+import RP.SchurBasisSolution

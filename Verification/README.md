@@ -59,3 +59,7 @@ Run 46616467786 at 173c369 passed all 39 individual axiom checks. The semantic a
 ## Exact hypotheses replay and quantitative Schur core
 
 Run 46621043202 at 2885440 passed all 41 individual axiom checks. The exact-hypothesis Gelfand route is now LEAN-CHECKED in its named scope. The original metric route and manuscript L5 gates remain unchanged. SchurChallenge and SchurSolution introduce eight candidate statements: recursive noncommutative coefficients, matrix offset multiplication/support, top-term vanishing, exact truncation, binomial norm control and transport into a normed ring. The target envelope is the existing schurEnvelope with dimension k+1. The proof does not yet construct a unitary Schur basis from spectral hypotheses, verify the Hermitian operator norm of the diagonal part, or transfer both A and A inverse via that basis. No manuscript-level Schur certification is claimed.
+
+## Orthonormal Schur adapter
+
+Run 46624058845 at dcf1762 passed all 49 individual axiom checks. The index type repair explicitly uses Fin d and its natural value in matrixOffset. The Schur coefficient recursion and transport retain the exact binomial envelope. The five SchurBasis candidates use actual Hilbert-space continuous operator norms and the algebra equivalence from orthonormal coordinates; Gram-Schmidt preserves initial spans, while triangular diagonal entries are proved spectral by the determinant. This does not yet assert existence of a full invariant flag or the full Schur lemma, nor does it imply L5.

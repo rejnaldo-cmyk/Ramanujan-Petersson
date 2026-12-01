@@ -1,7 +1,7 @@
 {
   "baseline": "v4",
   "reference_date": "2026-11-29",
-  "formal_status": "forty_one_scoped_declarations_checked_eight_candidates_pending",
+  "formal_status": "forty_nine_scoped_declarations_checked_five_candidates_pending",
   "L5_authorizations": [],
   "nodes": [
     {
@@ -1257,76 +1257,207 @@
       "declaration": "RP.Solution.matrixOffsetProduct",
       "statement": "RP.Challenge.MatrixOffsetProduct",
       "scope": "Matrix offset adds under multiplication",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurCoeffOffset",
       "statement": "RP.Challenge.SchurCoeffOffset",
       "scope": "Exact j-offset support of recursive ordered-word sum",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
       "dependencies": [
         "RP.Solution.matrixOffsetProduct"
-      ]
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurTopWordVanishes",
       "statement": "RP.Challenge.SchurTopWordVanishes",
       "scope": "Vanishing of the top omitted Y term in dimension k+1",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
       "dependencies": [
         "RP.Solution.matrixOffsetProduct",
         "RP.Solution.schurCoeffOffset"
-      ]
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurTruncatedExpansion",
       "statement": "RP.Challenge.SchurTruncatedExpansion",
       "scope": "Noncommutative truncated expansion under the top-term identity",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurCoefficientNorm",
       "statement": "RP.Challenge.SchurCoefficientNorm",
       "scope": "Exact Pascal binomial norm bound for recursive coefficients",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurTruncatedNorm",
       "statement": "RP.Challenge.SchurTruncatedNorm",
       "scope": "Quantitative scalar envelope for powers in a normed ring with truncation",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
       "dependencies": [
         "RP.Solution.schurTruncatedExpansion",
         "RP.Solution.schurCoefficientNorm"
-      ]
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurCoeffMap",
       "statement": "RP.Challenge.SchurCoeffMap",
       "scope": "Transport ordered-word coefficient through ring homomorphism",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
-      "dependencies": []
+      "dependencies": [],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
     },
     {
       "declaration": "RP.Solution.schurMatrixTransport",
       "statement": "RP.Challenge.SchurMatrixTransport",
       "scope": "Exact matrix Schur envelope conditional on triangular decomposition and norms in target algebra",
-      "status": "pending",
+      "status": "LEAN-CHECKED",
       "manuscript_node": "RP-SCHUR@4",
       "dependencies": [
         "RP.Solution.schurTopWordVanishes",
         "RP.Solution.schurCoeffMap",
         "RP.Solution.schurTruncatedNorm"
+      ],
+      "evidence": {
+        "commit": "dcf1762f5fb4602fb0e166988f032ff0fd87c97c",
+        "run": "https://github.com/rejnaldo-cmyk/Ramanujan-Petersson/actions/runs/46624058845",
+        "job_id": 142561011733,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "scope": "Exact named Lean proposition only; not a manuscript-level L5 authorization"
+      }
+    },
+    {
+      "declaration": "RP.Solution.gramSchmidtFlag",
+      "statement": "RP.Challenge.GramSchmidtFlag",
+      "scope": "Gram-Schmidt preserves ordered basis initial spans, given basis and dimension identity; does not construct an invariant flag",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.triangularDiagonalSpectrum",
+      "statement": "RP.Challenge.TriangularDiagonalSpectrum",
+      "scope": "Actual spectral membership of every upper triangular diagonal scalar",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.triangularRemainder",
+      "statement": "RP.Challenge.TriangularRemainder",
+      "scope": "Strict upper triangular remainder after subtracting diagonal",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orthonormalDiagonalNorm",
+      "statement": "RP.Challenge.OrthonormalDiagonalNorm",
+      "scope": "Operator norm bound for diagonal map in actual orthonormal coordinates; not elementwise matrix norm",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": []
+    },
+    {
+      "declaration": "RP.Solution.orthonormalSchurBound",
+      "statement": "RP.Challenge.OrthonormalSchurBound",
+      "scope": "Exact one-sided Schur power estimate given an orthonormal upper triangular representation and unimodular spectrum",
+      "status": "pending",
+      "manuscript_node": "RP-SCHUR@4",
+      "dependencies": [
+        "RP.Solution.triangularDiagonalSpectrum",
+        "RP.Solution.triangularRemainder",
+        "RP.Solution.orthonormalDiagonalNorm",
+        "RP.Solution.schurMatrixTransport"
       ]
     }
   ],
