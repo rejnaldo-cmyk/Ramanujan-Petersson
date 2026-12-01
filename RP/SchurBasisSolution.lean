@@ -42,8 +42,9 @@ theorem triangularDiagonalSpectrum : TriangularDiagonalSpectrum := by
     simp [Q, Matrix.sub_apply, Matrix.algebraMap_matrix_apply, hne, hz]
   have hdiag : Q i i = 0 := by
     simp [Q, Matrix.sub_apply, Matrix.algebraMap_matrix_apply]
-  rw [Matrix.det_of_upperTriangular hQ,
-    Finset.prod_eq_zero (Finset.mem_univ i) hdiag]
+  have hprod : (∏ j : Fin d, Q j j) = 0 :=
+    Finset.prod_eq_zero (f := fun j : Fin d => Q j j) (Finset.mem_univ i) hdiag
+  rw [Matrix.det_of_upperTriangular hQ, hprod]
   exact not_isUnit_zero
 
 theorem triangularRemainder : TriangularRemainder := by
