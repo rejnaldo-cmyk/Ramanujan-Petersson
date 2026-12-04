@@ -1,0 +1,42 @@
+name: Build attributed manuscript v4.1
+on:
+  push:
+    branches: [publication/zenodo-v4]
+    paths:
+      - 'Manuscript/v4.1/paper.tex'
+      - '.github/workflows/build-publication-v41.yml'
+permissions:
+  contents: read
+jobs:
+  manuscript:
+    if: github.ref == 'refs/heads/publication/zenodo-v4'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Confirm exact approved source
+        run: |
+          echo '453d1125d41b5ad65fb3e46d608ec863d9a6c58c3bdf6f862f918ad38f583cd0  Manuscript/v4.1/paper.tex' | sha256sum -c -
+      - name: Install TeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-fonts-recommended lmodern poppler-utils
+      - name: Compile and verify PDF
+        working-directory: Manuscript/v4.1
+        run: |
+          mkdir -p /tmp/rp-publication
+          for i in 1 2 3; do pdflatex -interaction=nonstopmode -halt-on-error -output-directory=/tmp/rp-publication paper.tex; done
+          if grep -E 'undefined references|undefined citations|Citation .* undefined|Reference .* undefined|Overfull' /tmp/rp-publication/paper.log; then exit 1; fi
+          pdfinfo /tmp/rp-publication/paper.pdf | grep -E '^Author: +Rejnaldo Narkaj$'
+          cp /tmp/rp-publication/paper.pdf paper.pdf
+          sha256sum paper.tex paper.pdf > SHA256SUMS
+      - name: Commit only the generated PDF and checksum to the publication branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add Manuscript/v4.1/paper.pdf Manuscript/v4.1/SHA256SUMS
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Archive compiled attributed manuscript v4.1'
+          git push origin HEAD:refs/heads/publication/zenodo-v4

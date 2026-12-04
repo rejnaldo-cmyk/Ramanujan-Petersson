@@ -1,0 +1,22 @@
+{
+  "title": "Ramanujan–Petersson: companion research repository and Lean 4 verification",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Narkaj, Rejnaldo",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>Companion research materials for an operator-theoretic deduction of the classical Ramanujan–Petersson bound for holomorphic cusp forms. The full arithmetic theorem is not claimed as formally verified.</p><p>Software archival metadata only. The software license remains undecided: do not trigger a GitHub release or Zenodo software deposit until the license, verification scope, and release contents are approved. The manuscript v4.1 is separately licensed CC BY 4.0 and should receive its own preprint record.</p>",
+  "keywords": [
+    "Ramanujan–Petersson",
+    "holomorphic cusp forms",
+    "Hecke operators",
+    "Frobenius",
+    "parabolic cohomology",
+    "spectral radius",
+    "positive bilateral energies",
+    "finite spectral certificates",
+    "Lean 4"
+  ]
+}

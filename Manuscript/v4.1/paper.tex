@@ -1,0 +1,315 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=27mm]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Ramanujan--Petersson: an operatorial proof}\fancyhead[R]{\small Positive spectral certificates}\fancyfoot[C]{\thepage}\setlength{\headheight}{14pt}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}\newtheorem{proposition}[theorem]{Proposition}\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}\newcommand{\F}{\mathbb F}\newcommand{\norm}[1]{\left\lVert #1\right\rVert}\newcommand{\abs}[1]{\left|#1\right|}\newcommand{\Tr}{\operatorname{tr}}\newcommand{\Spec}{\operatorname{Spec}}\newcommand{\Sym}{\operatorname{Sym}}\newcommand{\im}{\operatorname{im}}\newcommand{\diag}{\operatorname{diag}}
+\title{\textbf{The Ramanujan--Petersson Bound for Holomorphic Cusp Forms}\\[4pt]\large Positive bilateral energies, finite certificates and separation-free spectral amplification}
+\author{Rejnaldo Narkaj\\\small Independent Researcher}
+\date{November 29, 2026\\[2pt]\small Version 4.1 (attribution and license update: November 30, 2026)\\[3pt]\footnotesize \copyright\ 2026 Rejnaldo Narkaj. Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\hypersetup{pdfauthor={Rejnaldo Narkaj},pdftitle={The Ramanujan--Petersson Bound for Holomorphic Cusp Forms},pdfsubject={Positive bilateral energies, finite certificates and separation-free spectral amplification}}
+\begin{document}\maketitle\thispagestyle{empty}
+\begin{abstract}
+For a normalized holomorphic Hecke eigenform of weight $k\geq2$, level $N$ and arbitrary nebentypus, the classical Ramanujan--Petersson bound at a prime $p\nmid N$ follows from the congruence relation on parabolic cohomology and purity of weight $k-1$. We give an energy-based deduction: if $A$ has unimodular spectrum and commutes with a finite-order operator $D$, a positive bilateral sum of Gram matrices makes both $A$ and $A^{-1}$ arbitrarily close to contractions while preserving the unitarity of $D$. This yields $\rho(A+DA^{-1})\leq2$, together with an explicit finite certificate and a characterization of attainment of the optimal metric. For aggregate spectral observations, we derive a finite power-sum bound, a sharp-order modulus of Wasserstein stability from Fourier moments, and polynomial amplification bounds based on positive moment matrices. An even Chebyshev transform identifies exterior spectral growth exactly, even in the presence of a signed measure supported on the tempered interval.
+\end{abstract}
+\vspace{4pt}\noindent\textbf{Keywords:} Hecke operators; parabolic cohomology; Frobenius; positive energy; spectral radius; Fej\'er kernels; moment matrices.\\
+\textbf{MSC 2020:} 11F30, 11F80, 15A18, 42A10, 47A10.
+
+\section{Introduction and main theorem}\label{sec:intro}
+\begin{theorem}[Classical Ramanujan--Petersson bound]\label{main}
+Let $N\geq1$ and $k\geq2$ be integers, and let $\chi$ be a Dirichlet character modulo $N$. Let $f\in S_k(\Gamma_0(N),\chi)$ be a nonzero holomorphic cusp form with Fourier expansion $f(z)=\sum_{n\geq1}a_n(f)e^{2\pi inz}$ and $a_1(f)=1$. For any prime $p\nmid N$ for which $f$ is a $T_p$-eigenvector, with the classical normalization
+\begin{equation}\label{qexp}
+ (T_pf)(z)=\sum_{n\geq1}\left(a_{pn}(f)+\chi(p)p^{k-1}a_{n/p}(f)\right)e^{2\pi inz},
+\end{equation}
+where $a_{n/p}=0$ if $p\nmid n$, one has
+\[\boxed{\abs{a_p(f)}\leq2p^{(k-1)/2}.}\]
+No newform or primitivity hypothesis is required. If $f$ is a Hecke eigenform away from $N$, the conclusion holds for every $p\nmid N$.
+\end{theorem}
+Deligne's construction of modular Galois representations reduces the Ramanujan--Petersson bound to a purity statement; the original geometric argument uses the Riemann hypothesis over finite fields, while the subsequent theory of weights gives purity directly on the parabolic image \cite{Deligne69,Deligne74,Deligne80}. We use the latter route (Weil II, Corollary 3.3.6 and \S3.7.1). On that image the normalized Hecke operator has the form $A+DA^{-1}$, where $A$ has unimodular spectrum and commutes with the finite-order operator $D$. This relation allows the arithmetic input to be separated from the finite-dimensional energy argument.
+
+Section~\ref{sec:energy} constructs a common metric for $A$, $A^{-1}$ and $D$ (Theorem~\ref{metric}), including a finite certificate. Section~\ref{sec:arithmetic} applies it to the modular cohomology and proves Theorem~\ref{main}. If matrix entries are unavailable but traces of powers are known, Section~\ref{sec:power} provides a second certificate for the same spectral bound: the positivity argument specializes Tur\'an's power-sum approach and Andersson's use of the Fej\'er kernel \cite{Turan,Andersson}. Section~\ref{sec:stability} combines trigonometric approximation with transport duality \cite{Zygmund,Villani} to quantify what perturbed moments determine. Section~\ref{sec:gram} transfers this estimate to real spectra and contrasts Chebyshev's uniform-norm extremal principle with the moment-dependent Christoffel variational principle \cite{Rivlin,Simon}. The same even polynomials yield the growth and resolvent criteria of Theorem~\ref{signedgrowth} and Corollary~\ref{resolvent}, which require positivity only outside the tempered interval.
+
+\paragraph{Notation.} For a complex finite-dimensional vector space with a specified Hermitian product, $A^*$ is the adjoint, $\rho(A)$ is the spectral radius, and $P\succ0$ means positive definite Hermitian. For such $P$, $\norm{x}_P^2=\langle Px,x\rangle$ and $\norm{A}_P=\sup_{x\ne0}\norm{Ax}_P/\norm{x}_P$. The Loewner order is denoted by $\preceq$. All spectral assertions count algebraic eigenvalues, unless otherwise stated. Variational statements use nonzero spaces.
+\section{Bilateral energy and finite certificates}\label{sec:energy}
+\begin{lemma}[Schur growth without separation]\label{schur}
+Let $A\in GL_d(\C)$ have all eigenvalues of modulus one. In any fixed Hermitian norm, set $B=\max(\norm A,\norm{A^{-1}})$. Then for each $n\geq0$,
+\[\max\{\norm{A^n},\norm{A^{-n}}\}\leq S_d(n,B):=\sum_{j=0}^{d-1}\binom nj(B+1)^j,\]
+with $\binom nj=0$ for $j>n$.
+\end{lemma}
+\begin{proof}
+By unitary Schur triangularization (see \cite{HornJohnson}), $A$ is unitarily similar to $\Lambda+R$, with $\Lambda$ diagonal, $\norm\Lambda=1$, and $R$ strictly upper triangular, $\norm R\leq B+1$. Expand the $n$ factors distributively, without commuting $\Lambda$ and $R$. A word containing $j$ strictly upper triangular factors and otherwise diagonal factors is supported on entries $(a,b)$ with $b-a\geq j$: this follows inductively from matrix multiplication and preservation of the offset by diagonal factors. Hence all words with $j\geq d$ vanish. The remaining $\binom nj$ words have norm at most $(B+1)^j$ by submultiplicativity. Apply the same proof to $A^{-1}$, whose eigenvalues are also unimodular. The estimate includes $n=0$.
+\end{proof}
+\begin{theorem}[Common bilateral metric]\label{metric}
+Let $A,D\in GL(V)$, $0<\dim V=d<\infty$, satisfy
+\begin{equation}\label{hypA}
+\rho(A)\leq1,\quad\rho(A^{-1})\leq1,\quad AD=DA,\quad D^q=I\quad(q\geq1).
+\end{equation}
+For every $b>1$ there is $P_b\succ0$ with
+\begin{equation}\label{ineqmetric}
+ A^*P_bA\preceq b^2P_b,\qquad (A^{-1})^*P_bA^{-1}\preceq b^2P_b,\qquad D^*P_bD=P_b.
+\end{equation}
+\end{theorem}
+\begin{proof}
+The first two hypotheses force each eigenvalue of $A$ to have modulus one. Starting from an arbitrary positive Hermitian product, average it over the cyclic group:
+\[\langle x,y\rangle_0=q^{-1}\sum_{j=0}^{q-1}\langle D^jx,D^jy\rangle.\]
+It is positive definite by the $j=0$ summand, and invariant under $D$ by a cyclic shift. Define
+\[\mathcal E_b(x)=\sum_{n\in\Z}b^{-2|n|}\norm{A^nx}_0^2.\]
+By Lemma~\ref{schur}, $\norm{A^n}_0$ grows at most polynomially in $|n|$. Thus the matrix series converges absolutely in operator norm; its $n=0$ summand is the identity relative to $\langle\cdot,\cdot\rangle_0$. The corresponding Hermitian form is positive definite. For the direct action, shifting the integer index gives
+\[\mathcal E_b(Ax)=\sum_{m\in\Z}b^{-2|m-1|}\norm{A^mx}_0^2\leq b^2\mathcal E_b(x),\]
+since $|m-1|\geq |m|-1$. The inverse action is identical with $m+1$ replacing $m-1$. Finally $A^nD=DA^n$ for every integer $n$, so $\mathcal E_b(Dx)=\mathcal E_b(x)$. These three quadratic-form inequalities are exactly \eqref{ineqmetric}, expressed in the original product via the positive matrix $P_b$.
+\end{proof}
+\begin{theorem}[Operatorial extraction]\label{op}
+Under \eqref{hypA}, the operator $H=A+DA^{-1}$ satisfies $\rho(H)\leq2$.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{metric} gives $\norm A_{P_b}\leq b$, $\norm{A^{-1}}_{P_b}\leq b$, $\norm{D}_{P_b}=1$. Therefore $\norm H_{P_b}\leq2b$. For any eigenpair $(\lambda,v)$ with $v\ne0$, $|\lambda|\norm v_{P_b}=\norm{Hv}_{P_b}\leq2b\norm v_{P_b}$. Cancel the positive norm and let $b\downarrow1$. This argument does not pass to a limiting matrix and does not require the metric to attain its infimum.
+\end{proof}
+\begin{remark}[Simultaneous triangularization]
+Commuting complex matrices are simultaneously triangularizable. Indeed, an eigenspace of one is invariant under the other, giving a common eigenvector, and induction on the quotient gives a common triangular flag. In this basis the diagonal of $H$ consists of $a_j+d_ja_j^{-1}$ with $|a_j|=|d_j|=1$. The triangle inequality immediately gives $\rho(H)\leq2$. The energy argument also supplies the explicit matrices of Theorem~\ref{finite}.
+\end{remark}
+\begin{theorem}[Finite-horizon positive certificate]\label{finite}
+Under \eqref{hypA}, fix the $D$-invariant product above, $b>1$, and $L\geq1$. Let
+\[\mathcal E_{b,L}(x)=\sum_{n=-L}^{L}b^{-2|n|}\norm{A^nx}_0^2,\qquad
+\tau_L=b^{-2L}\max\{\norm{A^{L+1}}_0^2,\norm{A^{-L-1}}_0^2\}.\]
+Then the positive matrix representing $\mathcal E_{b,L}$ is $D$-invariant and
+\begin{equation}\label{finbound}
+\rho(H)\leq2\sqrt{b^2+\tau_L}\leq2\sqrt{b^2+b^{-2L}S_d(L+1,B)^2}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+The truncated sum dominates $\norm{x}_0^2$. Shifting the index for $Ax$ leaves one boundary term, $b^{-2L}\norm{A^{L+1}x}_0^2$. All other terms are bounded by $b^2\mathcal E_{b,L}(x)$. Hence $\mathcal E_{b,L}(Ax)\leq(b^2+\tau_L)\mathcal E_{b,L}(x)$. For $A^{-1}x$ the only additional term uses $A^{-L-1}$. Invariance under $D$ holds term by term. Apply the triangle inequality in the truncated norm and then Lemma~\ref{schur}. For fixed $b>1$, the polynomial $S_d(L+1,B)$ times $b^{-L}$ tends to zero as $L\to\infty$. Sending $L\to\infty$ first and $b\downarrow1$ second recovers the exact bound.
+\end{proof}
+\begin{proposition}[Variational profile and attainment]\label{var}
+Let $\mathcal P_D=\{P\succ0:D^*PD=P\}$. Under \eqref{hypA},
+\[\inf_{P\in\mathcal P_D}\max(\norm A_P,\norm{A^{-1}}_P)=1.\]
+The infimum is attained if and only if $A$ is diagonalizable over $\C$, equivalently if a positive Hermitian form makes both $A$ and $D$ unitary.
+\end{proposition}
+\begin{proof}
+The lower bound follows from spectral radii, both equal to one, and the upper bound follows from Theorem~\ref{metric}. At attainment both norms are at most one. Applying the direct and inverse norm inequalities to $x$ and $Ax$ gives equality of the norms, so $A$ is unitary in this product and diagonalizable. Conversely make an eigenbasis of a diagonalizable $A$ orthonormal. Since its eigenvalues have modulus one, $A$ is unitary. Average this product over the finite group generated by $D$; commutation preserves $A$-invariance and the average is $D$-invariant.
+\end{proof}
+\begin{remark}[Two obstructions]
+For $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ and $D=I$, the powers $A^n$ have off-diagonal entry $n$. Thus no positive invariant metric exists. Also commutation cannot simply be dropped: take $A=\begin{pmatrix}1&4\\0&1\end{pmatrix}$, $D=\begin{pmatrix}0&1\\1&0\end{pmatrix}$. Both spectral conditions and $D^2=I$ hold, but $A+DA^{-1}=\begin{pmatrix}1&5\\1&-3\end{pmatrix}$ has eigenvalues $2,-4$. For a perturbation $\widetilde H=H+E$, the same argument gives $\rho(\widetilde H)\leq2b+\norm E_{P_b}\leq2b+\sqrt{\kappa(P_b)}\norm E$, where $\kappa(P_b)=\norm{P_b}\norm{P_b^{-1}}$ in the reference norm.
+\end{remark}
+\section{Arithmetic realization and proof of the main theorem}\label{sec:arithmetic}
+\subsection{Choice of level and parabolic cohomology}
+Fix $p\nmid N$. Choose an integer $M\geq3$, divisible by $N$ and prime to $p$ (for instance multiply $N$ by a sufficiently large prime different from $p$). Choose a prime $\ell\nmid Mp$. Work with the full fine modular scheme $Y(M)$ over $\Z[1/M]$ parametrizing an elliptic curve with an unrestricted full level-$M$ structure, not only a fixed Weil-pairing component. This convention is important because Frobenius and Hecke correspondences may permute components. Let $\pi:\mathcal E\to Y(M)$ be the universal elliptic curve. Put $m=k-2$ and let $\mathcal L_m=\Sym^m R^1\pi_*\Q_\ell$ on the special fiber. With $Y_p=Y(M)_{\overline{\F}_p}$, define
+\begin{equation}\label{parab}
+ W_\ell=\im\left(H^1_c(Y_p,\mathcal L_m)\longrightarrow H^1(Y_p,\mathcal L_m)\right).
+\end{equation}
+Cohomology here is geometric $\ell$-adic \'etale cohomology. In the notation of \cite{Deligne69}, the symmetric-power exponent is $m$, so the modular weight is $m+2=k$.
+
+\subsection{Cohomological comparison, congruence and purity}\label{sec:comparison}
+The action and the spectrum of Frobenius on the parabolic image in \eqref{parab} are supplied by three classical results.
+
+\emph{Comparison with modular cohomology.} The parabolic Betti cohomology at full level $M$ has a rational structure and admits a Hecke-equivariant comparison with the generic-fiber $\ell$-adic cohomology. Its complexification contains the holomorphic cuspidal component via the Shimura isomorphism; the action of the finite adelic group preserves the decomposition. More explicitly, let $W_{B,M}$ denote the rational parabolic Betti cohomology of the complex fiber with coefficients in the $m$-th symmetric power of the elliptic cohomology local system. Equations (3.10)--(3.12) of \cite{Deligne69} identify the full-level invariants of the adelic cohomology with $W_{B,M}$ and identify its holomorphic summand with the space of weight-$m+2$ cusp forms. The adelic action respects that decomposition, so the spherical Hecke action at a prime outside $M$ does also. The correspondence (3.18) realizes that action on the finite-level cohomology. By Theorem 4.1 and Corollary 4.2 of the same reference, the relative parabolic image is a lisse $\Q_\ell$-sheaf over $\operatorname{Spec}\Z[1/(M\ell)]$, with formation compatible with base change as explained following Theorem 4.1. The trace and pullback maps defining the Hecke correspondence specialize by (4.5)--(4.7). Consequently the comparison and specialization identify the Hecke characteristic polynomials on $W_{B,M}$ and $W_\ell$. This assertion concerns the parabolic image, rather than ordinary or compactly supported cohomology alone.
+\par\medskip\noindent\emph{Congruence relation.} On \eqref{parab}, in the same normalization, geometric Frobenius $F$ and the level automorphism $D=I_p^*$ satisfy
+\begin{equation}\label{congruence}
+ T_p=F+DV,\qquad FV=VF=p^{m+1}I.
+\end{equation}
+This is \cite[Proposition 4.8 and Theorem 4.9]{Deligne69}. In its convention $I_p$ sends the marking $\alpha:E[M]\xrightarrow{\sim}(\Z/M\Z)^2$ to $\alpha/p$ and is the identity on the underlying elliptic curve; see (3.17). Since $p$ is invertible modulo $M$, $I_p$ has finite order dividing the multiplicative order of $p$ modulo $M$. The induced action on the universal cohomology sheaf has this finite order as well: after a full cycle the underlying family map and the marking are the identity. It is defined over the base field, so it commutes with $F$. In particular $D^q=I$ and $DF=FD$.
+\par\medskip\noindent\emph{Purity.} The Riemann hypothesis for elliptic curves over finite fields gives weight one for $R^1\pi_*\Q_\ell$; smooth proper base change makes this sheaf lisse. For a smooth finite-type scheme over $\F_p$ and a lisse pure sheaf of weight $m$, the image of $H^i_c\to H^i$ is pure of weight $m+i$ by \cite[Corollary 3.3.6]{Deligne80}. The exact application to symmetric powers of an elliptic family is stated in \cite[\S3.7.1]{Deligne80}. This is a theorem about geometric Frobenius and includes all components of the smooth scheme.
+\subsection{Checking the hypotheses and normalizations}
+For each closed point $x$ of the special fiber with residue cardinality $q_x$, the Frobenius eigenvalues on $H^1(\mathcal E_x,\Q_\ell)$ have complex moduli $q_x^{1/2}$. The eigenvalues on the $m$-th symmetric power are $\alpha_x^{m-j}\beta_x^j$, $0\leq j\leq m$, hence have moduli $q_x^{m/2}$. This assertion also holds without semisimplicity, by triangularization. Therefore $\mathcal L_m$ is pure of weight $m$; when $m=0$ it is the constant sheaf. The purity theorem of \cite[Corollary 3.3.6]{Deligne80} at $i=1$ gives weight $m+1=k-1$ on $W_\ell$.
+
+Choose a field embedding $\iota:\overline{\Q}_\ell\hookrightarrow\C$ (an abstract field embedding, not a continuous one). Set $W=W_\ell\otimes_{\Q_\ell,\iota}\C$, using the restriction of $\iota$ to $\Q_\ell$, and transport all endomorphisms. Every eigenvalue of $F$ on $W$ has modulus
+\[r=p^{(k-1)/2}>0.\]
+The Hecke characteristic polynomial agrees with that on complex Betti cohomology by the rational comparison above; therefore the eigenvalue corresponding to the original complex form is present regardless of the choice of $\iota$.
+
+\begin{lemma}[Level and normalization compatibility]\label{levelcompat}
+The inclusion of a weight-$k$ cusp form with nebentypus $\chi$ at level $N$ into the holomorphic full-level-$M$ summand of $W_{B,M}\otimes_\Q\C$ is injective and intertwines the operator in \eqref{qexp} with the cohomological correspondence \eqref{congruence} at $p\nmid M$.
+\end{lemma}
+\begin{proof}
+View $f$ as a form on $\Gamma_1(N)$, with diamond eigencharacter $\chi$; the transformation law forces $\chi(-1)=(-1)^k$ if the form is nonzero. Its adelic lift is fixed by $K_1(N)$ and hence by $K(M)=\ker(GL_2(\widehat\Z)\to GL_2(\Z/M\Z))$. The inclusion of invariant subspaces in the same adelic space is injective. At $p$, both levels have local factor $GL_2(\Z_p)$, so the unramified double-coset operator commutes with the inclusion. Equivariance and the holomorphic injection into cohomology are those of \cite[(3.10)--(3.12), Proposition 3.18]{Deligne69}; specialization was established in Section~\ref{sec:comparison}.
+
+For clarity, we check the classical normalization independently. Write $E_z=\C/(\Z+z\Z)$ with its point $1/N$ and differential $dw$. The unramified correspondence takes the sum over cyclic subgroups of order $p$. In weight $k$ the action on modular forms is $1/p$ times the sum of evaluations on the quotient with the differential descending $dw$. This factor is also obtained from the cohomological correspondence: the Shimura map uses the Kodaira--Spencer identification $\omega^{\otimes2}\simeq\Omega^1$ and the $m$-th symmetric power; pullback along a degree-$p$ isogeny on the Kodaira--Spencer pairing introduces the inverse degree $1/p$. Equivalently, on the analytic uniformization the correspondence acts on weight-$k$ functions by $p^{k-1}(cz+d)^{-k} f((az+b)/(cz+d))$ for determinant-$p$ representatives, with the corresponding level action. This is the unnormalized correspondence of \cite[\S2, (3.16)--(3.18)]{Deligne69}.
+
+The $p$ subgroups generated by $(z+b)/p$, $0\leq b<p$, give quotients with parameters $(z+b)/p$, the same marked point $1/N$ and the same differential. The remaining subgroup, generated by $1/p$, gives the quotient identified with $E_{pz}$ by $w\mapsto pw$. Its marked point becomes $p/N$, and the descending differential is $dw/p$ in the target coordinate. Homogeneity of weight $k$ and the diamond action then give the remaining contribution $p^k\chi(p) f(pz)$ before division by $p$. Thus the action is
+\[
+ \frac1p\sum_{b=0}^{p-1}f\bigl((z+b)/p\bigr)+\chi(p)p^{k-1}f(pz).
+\]
+Summing the Fourier series over $b$ removes exactly the indices not divisible by $p$ and gives \eqref{qexp}. This calculation applies at the original prime-to-$p$ level, and the same isogeny correspondence transports the full marking at level $M$. The inclusion therefore has the claimed intertwining property.
+\end{proof}
+In particular, $W\ne0$ whenever the form in Theorem~\ref{main} exists. Lemma~\ref{levelcompat} and $a_1(f)=1$ identify its Hecke eigenvalue as $a_p(f)$. No diagonalizability or primitivity of $f$ is used in this transfer.
+
+\subsection{Completion by bilateral energy}
+\begin{proof}[Proof of Theorem~\ref{main}]
+From \eqref{congruence} we get $V=r^2F^{-1}$, so for $A=r^{-1}F$,
+\begin{equation}\label{normalized}
+ r^{-1}T_p=A+DA^{-1}.
+\end{equation}
+Purity gives $\rho(A)=\rho(A^{-1})=1$. The level action $D$ commutes with $F$ and has finite order. Thus Theorem~\ref{op} applies and $\rho(T_p)\leq2r$. Since $a_p(f)$ is an eigenvalue of $T_p$, Theorem~\ref{main} follows. All choices of $M$ and $\ell$ were possible for every good prime, including $p=2,3$; no character-specific restriction was imposed.
+\end{proof}
+
+\begin{corollary}[Explicit finite certificate on cohomology]\label{cohomfinite}
+In the notation of Theorem~\ref{finite}, apply the bound \eqref{finbound} to \eqref{normalized} on the parabolic space \eqref{parab}:
+\[\abs{a_p(f)}\leq 2r\sqrt{b^2+b^{-2L}S_d(L+1,B)^2},\qquad b>1,\quad L\geq1.\]
+\end{corollary}
+\begin{proof}
+The hypotheses \eqref{hypA} hold by the purity and congruence results of Section~\ref{sec:comparison}. The finite certificate \eqref{finbound} therefore applies to the eigenvalue $a_p(f)/r$. This is valid for any $D$-invariant Hermitian reference product on $W$. For fixed $b$, the remainder tends to zero by Lemma~\ref{schur}.
+\end{proof}
+\section{Positive certificates from spectral moments}\label{sec:power}
+The certificate \eqref{ineqmetric} acts on vectors. A complementary approach is available when only traces of powers of the operator in \eqref{normalized} are accessible: the eigenvalues then enter through their power sums with algebraic multiplicities. The following Fej\'er-kernel estimate yields a finite radius bound from such scalar data.
+\begin{theorem}[Positive certificate on the closed disk]\label{fejer}
+Let $z_j\in\C$, $|z_j|\leq1$, and $a_j>0$, $1\leq j\leq s$. Put $A_0=\sum_j a_j$, $P_n=\sum_j a_j z_j^n$. For $|u|=1$, let $a(u)=\sum_{z_j=u}a_j$. For $N\geq1$,
+\[\max_{1\leq n\leq N}|P_n|\geq\frac{(N+1)a(u)-A_0}{N}.\]
+\end{theorem}
+\begin{proof}
+Define $K_N(z)=1+2\operatorname{Re}\sum_{n=1}^{N}(1-n/(N+1))z^n$. On the circle, expanding a square yields $K_N(e^{it})=|\sum_{j=0}^{N}e^{ijt}|^2/(N+1)\geq0$. The function is harmonic on the disk, continuous up to the boundary, and hence nonnegative throughout the closed disk by the minimum principle. At $z=1$ its value is $N+1$. Thus
+\begin{align*}
+(N+1)a(u)&\leq\sum_j a_j K_N(z_j\bar u)\\
+&=A_0+2\operatorname{Re}\sum_{n=1}^N(1-n/(N+1))P_n\bar u^n\\
+&\leq A_0+N\max_{1\leq n\leq N}|P_n|.
+\end{align*}
+Rearrange. 
+\end{proof}
+\begin{corollary}[Finite extraction of the maximal radius]\label{radius}
+Let $\lambda_1,\ldots,\lambda_s\in\C$, $s\geq1$, with repetitions allowed. Suppose $C>0$, $d_0\geq0$, $r_0\geq0$ and
+\[\left|\sum_{j=1}^s\lambda_j^n\right|\leq C(n+1)^{d_0}r_0^n\quad(1\leq n\leq2sL).\]
+For any integer $L\geq1$,
+\[\max_j|\lambda_j|\leq r_0\max\{1,2C(2sL+1)^{d_0}\}^{1/L}.\]
+If the moment bound holds at every positive integer then $\max_j|\lambda_j|\leq r_0$.
+\end{corollary}
+\begin{proof}
+Let $R=\max_j|\lambda_j|$. If $R=0$ the conclusion is immediate. Otherwise apply Theorem~\ref{fejer} to $z_j=(\lambda_j/R)^L$, all weights one, and $N=2s$. A boundary point has weight at least one, so some $1\leq n\leq2s$ satisfies $|\sum_j z_j^n|\geq(s+1)/(2s)>1/2$. Consequently $1/2\leq C(2sL+1)^{d_0}(r_0/R)^{Ln}$. If $r_0=0$ this contradicts $R>0$; if $R\leq r_0$ there is nothing to prove; otherwise $r_0/R<1$ and $Ln\geq L$ give the claimed bound. Let $L\to\infty$ for the last assertion.
+\end{proof}
+\begin{proposition}[Exterior spectral agreement from signed moments]\label{exterior}
+Let $\Lambda,\Xi$ be finite multisets of complex numbers, $R_n=\sum_{z\in\Lambda}z^n-\sum_{z\in\Xi}z^n$ for $n\geq1$. If $\limsup |R_n|^{1/n}\leq r_0$, where $r_0\geq0$, then the multiplicities in $\Lambda$ and $\Xi$ coincide at each $|z|>r_0$.
+\end{proposition}
+\begin{proof}
+Group equal nonzero values $z$ with signed multiplicity $c_z$. Near zero the function $\sum_{n\geq1}R_nt^n$ equals the rational function $\sum_z c_zzt/(1-zt)$. The power series is analytic for $|t|<1/r_0$ (entire for $r_0=0$). Each nonzero $c_z$ produces a nonremovable simple pole at $1/z$, distinct from the others. The identity theorem on the punctured disk contradicts any such pole in the disk of analyticity. Thus $c_z=0$ for $|z|>r_0$.
+\end{proof}
+\begin{remark}
+With arbitrary signed or complex weights, a finite positive certificate of this kind need not exist: $1-e^{inh}$ can be uniformly arbitrarily small for all $1\leq n\leq N$, as $h\to0$. Also, the $s$ equally spaced $s$-th roots of unity have vanishing power sums at all $1\leq n<s$, even after scaling the roots by an arbitrarily large common radius. These examples identify the role of positivity in Theorem~\ref{fejer} and the number of moments in Corollary~\ref{radius}.
+\end{remark}
+\subsection{A trace certificate for the Hecke operator}
+The congruence relation \eqref{congruence} of Section~\ref{sec:comparison} leads to a direct expression for the traces of the normalized Hecke operator in \eqref{normalized}. By commutation in \eqref{hypA},
+\[
+ \Tr(H^n)=\sum_{j=0}^n\binom nj\Tr(D^jA^{n-2j}).
+\]
+Suppose more generally that $A$ and $D$ are commuting invertible operators on a $d$-dimensional complex space and that $|\Tr(D^jA^{n-2j})|\leq C(n+1)^a$ for $0\leq j\leq n$ and $1\leq n\leq 2dL$, with $C>0$ and $a\geq0$. The binomial identity gives $|\Tr(H^n)|\leq C(n+1)^a2^n$. Since the trace of a power is the power sum of the eigenvalues counted with multiplicity (also for nondiagonalizable operators), Corollary~\ref{radius} yields
+\[
+ \rho(H)\leq2\max\{1,2C(2dL+1)^a\}^{1/L}.
+\]
+For the cohomological operators, purity and the common triangular flag give $|\Tr(D^jA^{n-2j})|\leq d$. Letting $L\to\infty$ proves Theorem~\ref{main} via Section~\ref{sec:arithmetic}. Unlike Corollary~\ref{cohomfinite}, this certificate uses traces alone.
+
+\section{Stability of spectral measures}\label{sec:stability}
+The power-sum estimate in Theorem~\ref{fejer} uses a positive trigonometric kernel to detect a boundary atom. The same kernel, normalized to have peak one, yields local mass estimates from perturbed Fourier moments. Replacing it by a Jackson kernel gives a global transport estimate; the Fourier estimates below use the conventions of \cite{Zygmund}.
+Let $\mathbb T=\R/(2\pi\Z)$ with its geodesic distance, and write $\widehat\mu(n)=\int e^{in\theta}\,d\mu(\theta)$. A normalized Fej\'er filter is
+\[F_L(t)=L^{-2}\left|\sum_{j=0}^{L-1}e^{ijt}\right|^2,\quad L\geq1.\]
+It satisfies $0\leq F_L\leq1$, $F_L(0)=1$, and $F_L(t)\leq\min(1,\pi^2/(L^2t^2))$ for $0<|t|\leq\pi$, by the geometric-sum formula and $\sin(|t|/2)\geq |t|/\pi$. For a positive measure $\mu$ of mass $A_0$, define
+\[B_L(u)=\int F_L(\theta-u)\,d\mu(\theta)=\frac1L\sum_{|n|<L}(1-|n|/L)\widehat\mu(n)e^{-inu}.\]
+For $0<\rho\leq\pi$, positivity and splitting the integral give
+\[\mu(\{u\})\leq B_L(u)\leq\mu(B_\rho(u))+\pi^2 A_0/(L^2\rho^2),\]
+where $B_\rho(u)$ is the open geodesic ball. If every moment entering the displayed sum has error at most $\varepsilon$ (including the zeroth unless it is known exactly), then $|\widehat B_L-B_L|\leq\varepsilon$, since the nonnegative coefficients sum to one. This yields a noise-stable smoothed mass observable.
+\begin{theorem}[Sharp-order Wasserstein modulus]\label{wasserstein}
+For $N\geq1$, $0\leq\varepsilon\leq2$, define
+\[\mathcal S_N(\varepsilon)=\sup\{W_1(\mu,\nu):\mu,\nu\text{ probabilities on }\mathbb T,\ \max_{1\leq n\leq N}|\widehat\mu(n)-\widehat\nu(n)|\leq\varepsilon\}.\]
+Set $q=\lfloor N/2\rfloor+1$. Then
+\begin{equation}\label{Wbound}
+\max\left(\frac\pi{N+1},\frac{\pi\varepsilon}{2}\right)\leq\mathcal S_N(\varepsilon)\leq\min\left(\pi,\frac{3\pi}{q}+\frac\pi{\sqrt3}\varepsilon\right).
+\end{equation}
+In particular the order is $N^{-1}+\varepsilon$, uniformly on this domain.
+\end{theorem}
+\begin{proof}
+Use normalized Haar measure $dt/(2\pi)$ on $\mathbb T$ and the Jackson kernel $J_q=D_q/Z_q$ where $D_q(t)=|\sum_{j=0}^{q-1}e^{ijt}|^4$. Squaring the coefficients of the squared geometric sum gives $Z_q=q^2+2\sum_{j=1}^{q-1}j^2=q(2q^2+1)/3\geq2q^3/3$. The bound $D_q(t)\leq\min(q^4,\pi^4/|t|^4)$ yields
+\[\int |t|D_q(t)\frac{dt}{2\pi}\leq\frac1\pi\left(q^4\int_0^{\pi/q}t\,dt+\pi^4\int_{\pi/q}^\pi t^{-3}\,dt\right)\leq\pi q^2.\]
+Thus every real 1-Lipschitz $f$ satisfies $\norm{f-f*J_q}_\infty\leq3\pi/(2q)$. The convolution has degree at most $2(q-1)\leq N$, and each Fourier coefficient of $J_q$ has modulus at most one because it is a positive probability kernel. The difference of the integrals of the convolution against $\mu,\nu$ is at most $\varepsilon\sum_{n\ne0}|\widehat f(n)|$, using conjugate symmetry and equality of mass. By Parseval on the weak derivative and Cauchy--Schwarz,
+\[\sum_{n\ne0}|\widehat f(n)|\leq\left(\sum_{n\ne0}n^{-2}\right)^{1/2}\left(\sum_{n\ne0}n^2|\widehat f(n)|^2\right)^{1/2}\leq\pi/\sqrt3.\]
+Here $\widehat f$ uses normalized Haar measure and either Fourier sign convention in the modulus. The derivative exists a.e. and has magnitude at most one. The Kantorovich--Rubinstein duality \cite{Villani} now gives the upper bound, together with the diameter $\pi$.
+
+For the first lower bound, take the uniform probability on the $N+1$ equally spaced points and its rotation by $\pi/(N+1)$. Their first $N$ nonzero Fourier moments vanish. Every pair of support points from the two measures has geodesic distance at least $\pi/(N+1)$, and the stated rotation realizes that transport cost. For the second, take $\mu=\delta_0$, $\nu=(1-a)\delta_0+a\delta_\pi$, $a=\varepsilon/2$. Each moment differs by at most $2a$, and the transport cost is $a\pi$. The lower bounds are attained by separate pairs. Since a maximum dominates half the sum, the asserted uniform order follows.
+\end{proof}
+Exact mass at a fixed point is discontinuous in this moment topology: the pair $\delta_0,\delta_h$ has moment errors at most $N|h|$ yet different mass at zero by one for every nonzero sufficiently small $h$. Thus the weaker metric is essential.
+\section{Optimal amplification for real spectra}\label{sec:gram}
+For a real spectral measure the tempered interval is $[-2,2]$. On the $d_0$-eigenspace of the finite-order $D$ in \eqref{normalized}, choose a square root $s_0$ of $d_0$. Multiplying $H=A+DA^{-1}$ by $s_0^{-1}$ sends its diagonal values $a+d_0/a$ to $2\operatorname{Re}(a/s_0)$ when $|a|=1$. This refines the disk bound of Theorem~\ref{op} on each such eigenspace, including in the presence of Jordan blocks.
+
+The map $g(t)=2\cos t$ from the circle to the real interval is $2$-Lipschitz. Thus the pushforwards of the two probability measures of Theorem~\ref{wasserstein} satisfy
+\[
+ W_1(g_*\mu,g_*\nu)\leq 2W_1(\mu,\nu)\leq 2\min\left(\pi,\frac{3\pi}{q}+\frac{\pi}{\sqrt3}\varepsilon\right),
+\]
+by transporting a coupling through $g$ and using \eqref{Wbound}. This controls Lipschitz observables of the projected spectra from noisy circle moments. The separate support question for a real measure that might have exterior atoms requires amplification rather than weak transport control. Its optimal polynomial depends on whether the constraint is a supremum norm or a moment energy.
+\begin{theorem}[Minimax polynomial amplification]\label{cheb}
+For $x_*>2$, $L\geq0$, the supremum of $|P(x_*)|$ over complex polynomials of degree at most $L$ with $\sup_{[-2,2]}|P|\leq1$ equals $T_L(x_*/2)$, where $T_L(\cos t)=\cos(Lt)$. Equivalently, if $x_*=2\cosh\theta$, the optimum is $\cosh(L\theta)$.
+\end{theorem}
+\begin{proof}
+For $L=0$ the result is immediate. The polynomial $T_L(x/2)$ is admissible. Rotate a putative better complex polynomial by a phase and take its real part; its value at $x_*$ remains positive and unchanged in modulus. If the resulting real $P$ beats the optimum, put $c=T_L(x_*/2)/P(x_*)\in(0,1)$ and $R=T_L(x/2)-cP(x)$. At $x_i=2\cos(i\pi/L)$, $0\leq i\leq L$, the signs of $R$ alternate strictly. Thus $R$ has at least $L$ distinct roots between these points, and the further root $x_*$, contradicting its nonzero degree at most $L$. The hyperbolic identity follows from the same recurrence or analytic continuation. This is the classical Chebyshev extremal principle \cite{Rivlin}.
+\end{proof}
+Put $Q_j(x)=U_j(x/2)$, with $Q_0=1$, $Q_1=x$, $Q_{j+1}=xQ_j-Q_{j-1}$, and $v_L(x)=(Q_0(x),\ldots,Q_L(x))^\top$. Let $\mu$ be a positive finite measure on $\R$ with finite moment of order $2L$. Define $G_L=\int v_Lv_L^\top\,d\mu$.
+\begin{theorem}[Gram-optimal amplification]\label{gram}
+If $G_L\succ0$, then
+\[\sup_{a\ne0}\frac{|a^*v_L(x_*)|^2}{a^*G_La}=v_L(x_*)^\top G_L^{-1}v_L(x_*).\]
+If $\mu$ assigns mass $w_*>0$ to $x_*$, the reciprocal of the right-hand side bounds $w_*$ from above.
+\end{theorem}
+\begin{proof}
+Cauchy--Schwarz on $G_L^{1/2}a$ and $G_L^{-1/2}v_L(x_*)$ gives the upper bound and equality for $a=G_L^{-1}v_L(x_*)$ (nonzero since $Q_0=1$). The mass condition implies $G_L\succeq w_*v_L(x_*)v_L(x_*)^\top$. Substitution of the extremizer gives $w_*\leq (v_L^\top G_L^{-1}v_L)^{-1}$. This is the finite-dimensional Christoffel variational principle; compare \cite[Theorem 9.2]{Simon}.
+\end{proof}
+\begin{proposition}[Moment-to-Gram certificate, including singular matrices]\label{momentgram}
+Suppose $\mu$ is a probability, $b_j=\int Q_j\,d\mu$, and $|b_j|\leq\varepsilon_L$ for $1\leq j\leq2L$. Then
+\[\norm{G_L-I}_{\mathrm{op}}\leq\frac{(L+1)(L+2)}2\varepsilon_L.\]
+For an atom $x_*$ with $|x_*|=2\cosh\theta>2$ of mass $w_*$,
+\[w_*e^{2L\theta}\leq1+\frac{(L+1)(L+2)}2\varepsilon_L.\]
+\end{proposition}
+\begin{proof}
+The identity $Q_iQ_j=\sum_{r=0}^{\min(i,j)}Q_{i+j-2r}$ follows, for $x=t+t^{-1}$, by multiplying $Q_j(x)=\sum_{r=0}^j t^{j-2r}$ and comparing coefficients; polynomial identity extends it to all $x$. The term $b_0=1$ occurs precisely when $i=j$, once. Thus each entry of $G_L-I$ has absolute value at most $(\min(i,j)+1)\varepsilon_L$. The maximum row sum is bounded by $\sum_{j=0}^L(j+1)\varepsilon_L$, and symmetry bounds the operator norm by that sum. Since $G_L\succeq w_*v_L(x_*)v_L(x_*)^\top$, its maximal eigenvalue is at least $w_*\norm{v_L(x_*)}^2$. Finally $|Q_L(x_*)|=\sum_{j=0}^Le^{(L-2j)\theta}\geq e^{L\theta}$ (use parity for negative $x_*$). No inverse is needed.
+\end{proof}
+For example, the probability measure with density $(2\pi)^{-1}\sqrt{4-x^2}$ on $[-2,2]$ has $b_0=1$ and $b_j=0$ for $j\geq1$. Indeed the substitution $x=2\cos t$ reduces the moment integrals to the orthogonality of $\sin((j+1)t)$ and $\sin t$. Its Gram matrices are exactly the identity. Proposition~\ref{momentgram} quantifies the effect of departures from these moments.
+\subsection{A positive moment criterion for spectral support}
+\begin{proposition}[Positive-energy reduction]\label{maass}
+For a finite or countable family $x_j\in\R$ with weights $w_j>0$ and $0<W_0=\sum_jw_j<\infty$, let $E_m=\sum_jw_j|Q_m(x_j)|^2$ (allowed to be infinite). The following are equivalent: all $|x_j|\leq2$; $E_m\leq W_0(m+1)^2$ for every $m\geq0$; $\limsup_{m\to\infty}E_m^{1/(2m)}\leq1$.
+\end{proposition}
+\begin{proof}
+For $|x|\leq2$, the geometric-sum expression with $t$ unimodular gives $|Q_m(x)|\leq m+1$. This proves the first implication, and taking roots proves the second. Conversely an exceptional $|x_j|=2\cosh\theta$ with $\theta>0$ gives $E_m\geq w_j e^{2m\theta}$, a contradiction. In particular if $E_m\ll_\varepsilon p^{\varepsilon m}$ for every $\varepsilon>0$ with weights fixed and positive, all such $x_j$ are tempered.
+\end{proof}
+\begin{theorem}[Exterior growth with a signed interior contribution]\label{signedgrowth}
+Let $\mu$ be a finite positive measure supported in $[-R,R]$, $R\geq2$, and let $\nu$ be a finite real signed measure supported in $[-2,2]$. Write $W=\mu(\R)+\|\nu\|_{\mathrm{TV}}$ and
+\[
+ b_n=2\int T_{2n}(x/2)\,d(\mu+\nu)(x),\qquad
+ \theta_* = \sup_{x\in\operatorname{supp}\mu}\operatorname{arcosh}\bigl(\max(1,|x|/2)\bigr),
+\]
+with $\theta_*=0$ for the zero measure. Then
+\begin{equation}\label{expgrowth}
+ \lim_{n\to\infty}\frac{\log(1+|b_n|)}{2n}=\theta_*.
+\end{equation}
+In particular the support of $\mu$ is contained in $[-2,2]$ if and only if $(b_n)$ is bounded, equivalently if the limit inferior in \eqref{expgrowth} vanishes. For a positive atom of mass $w$ at $|x|=2\cosh\theta>2$, one has $w e^{2n\theta}\leq b_n+2W$.
+\end{theorem}
+\begin{proof}
+On $[-2,2]$ the integrand $T_{2n}(x/2)$ has modulus at most one. Outside that interval it equals $\cosh(2n\theta(x))$ and is positive by parity. Hence $|b_n|\leq2W e^{2n\theta_*}$. If $\theta_*>0$, for each $0<\eta<\theta_*$ the set $\{x:\theta(x)>\eta\}$ has positive $\mu$-mass $w_\eta$, by continuity and the definition of support. Its contribution is at least $w_\eta e^{2n\eta}$; the remaining exterior contribution is nonnegative, and the interior contributions are bounded below by $-2W$. This proves $b_n\geq w_\eta e^{2n\eta}-2W$. Taking logarithms for sufficiently large $n$, then letting $\eta\uparrow\theta_*$, gives \eqref{expgrowth}. When $\theta_*=0$ boundedness follows directly. The same lower estimate restricted to a single atom proves the finite inequality.
+\end{proof}
+The difference identity $Q_{2n}-Q_{2n-2}=2T_{2n}(\,\cdot\,/2)$ follows from the geometric-sum formula in Proposition~\ref{momentgram}. It removes the factor linear in $n$ on the tempered interval. Theorem~\ref{signedgrowth} permits a signed interior contribution without allowing cancellation of exterior positive mass. In particular it extends Proposition~\ref{maass} to observations with a bounded signed interior background.
+
+\begin{corollary}[Resolvent support criterion]\label{resolvent}
+Under the hypotheses of Theorem~\ref{signedgrowth}, let $\sigma$ be the pushforward of $\mu+\nu$ by $x\mapsto x^2-2$, and put $W_s=\sigma(\R)$. The power series $F(z)=W_s+\sum_{n\geq1}b_nz^n$ satisfies, near zero,
+\begin{equation}\label{stieltjes}
+ F(z)=\int\frac{1-z^2}{1-yz+z^2}\,d\sigma(y)
+     =\frac{1-z^2}{z}\int\frac{d\sigma(y)}{z+z^{-1}-y}.
+\end{equation}
+The last expression is interpreted by continuity at $z=0$. The support of $\mu$ lies in $[-2,2]$ if and only if $F$ is holomorphic throughout $|z|<1$, equivalently if it admits holomorphic continuation along the entire real interval $[0,1)$.
+\end{corollary}
+\begin{proof}
+The identity $T_{2n}(x/2)=T_n((x^2-2)/2)$ and the generating function for Chebyshev polynomials yield \eqref{stieltjes} by absolute uniform convergence on a sufficiently small disk, since $\sigma$ has compact support. If $\mu$ is supported in $[-2,2]$, the bounded coefficients from Theorem~\ref{signedgrowth} give holomorphy in the unit disk. Otherwise the radius of convergence is $r=e^{-2\theta_*}<1$ by \eqref{expgrowth}. The coefficients $b_n+2W$ are nonnegative. Adding $2Wz/(1-z)$ and a constant at least $|W_s|$ to $F$ therefore produces a power series with nonnegative coefficients and unchanged radius $r$. Pringsheim's theorem implies a singularity at the positive real point $r$. For completeness, if the series were analytic in a neighborhood of $r$, take a real $t<r$ sufficiently close to $r$. The Taylor series about $t$ would converge at some $t+s>r$ with $s>0$. Expanding its nonnegative derivatives term by term and interchanging the resulting nonnegative sums shows convergence of the original series at $t+s$, a contradiction. The added terms are analytic at $r$, so the singularity belongs to $F$. Thus analytic continuation along the full real interval is impossible.
+\end{proof}
+The resolvent criterion extends the pole-detection principle of Proposition~\ref{exterior} from finite power sums to compactly supported real spectral measures with a signed interior part. For finite-dimensional cohomology, Section~\ref{sec:arithmetic} supplies the support bound directly; the criterion is useful when only aggregate observations are accessible.
+
+For normalized real Hecke eigenvalues $x_j=\lambda_j(p)$ of a trivial-character Maass family at a good prime, the Hecke recurrence identifies $Q_m(x_j)$ with $\lambda_j(p^m)$; see \cite{KnightlyLi}. Proposition~\ref{maass} thus expresses local temperedness of this family as a condition on its positive moments with fixed summable weights. Theorem~\ref{signedgrowth} isolates the exponential contribution of any exceptional eigenvalue even when bounded signed spectral terms are present. This is the type of spectral energy that occurs on the spectral side of the Kuznetsov formula in the conditional Ramanujan argument of Sarnak and Tsimerman \cite{SarnakTsimerman}.
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{2pt}
+\setlength{\parskip}{0pt}
+\bibitem{Deligne69} P. Deligne, \emph{Formes modulaires et repr\'esentations $\ell$-adiques}, S\'eminaire Bourbaki, expos\'e 355 (1969), in S\'eminaire Bourbaki 1968/69, Lecture Notes in Mathematics 179, Springer, 1971, pp. 139--172. \url{https://archive.numdam.org/item/SB_1968-1969__11__139_0/}. English translation: \url{https://publications.ias.edu/sites/default/files/5_FormesModulaires.pdf}.
+\bibitem{Deligne80} P. Deligne, \emph{La conjecture de Weil II}, Publ. Math. IH\'ES \textbf{52} (1980), 137--252. \href{https://doi.org/10.1007/BF02684780}{doi:10.1007/BF02684780}. Especially Corollary 3.3.6 and \S3.7.1.
+\bibitem{Deligne74} P. Deligne, \emph{La conjecture de Weil I}, Publ. Math. IH\'ES \textbf{43} (1974), 273--307. \href{https://doi.org/10.1007/BF02684373}{doi:10.1007/BF02684373}.
+\bibitem{HornJohnson} R. A. Horn and C. R. Johnson, \emph{Matrix Analysis}, 2nd ed., Cambridge University Press, 2013.
+\bibitem{Andersson} J. Andersson, \emph{Lower bounds in some power sum problems}, preprint, 2007, \url{https://arxiv.org/abs/0704.1879}.
+\bibitem{Turan} P. Tur\'an, \emph{On a New Method of Analysis and Its Applications}, Wiley-Interscience, 1984.
+\bibitem{Zygmund} A. Zygmund, \emph{Trigonometric Series}, 3rd ed., Cambridge University Press, 2002.
+\bibitem{Villani} C. Villani, \emph{Optimal Transport: Old and New}, Grundlehren der mathematischen Wissenschaften 338, Springer, 2009, \href{https://doi.org/10.1007/978-3-540-71050-9}{doi:10.1007/978-3-540-71050-9}.
+\bibitem{Rivlin} T. J. Rivlin, \emph{Chebyshev Polynomials: From Approximation Theory to Algebra and Number Theory}, 2nd ed., Wiley, 1990.
+\bibitem{Simon} B. Simon, \emph{The Christoffel--Darboux kernel}, 2008, \url{https://arxiv.org/abs/0806.1528}, Theorem 9.2.
+\bibitem{KnightlyLi} A. Knightly and C. Li, \emph{Kuznetsov's trace formula and the Hecke eigenvalues of Maass forms}, Memoirs of the American Mathematical Society \textbf{224} (2013), no. 1055. \url{https://arxiv.org/abs/1202.0189}.
+\bibitem{SarnakTsimerman} P. Sarnak and J. Tsimerman, \emph{On Linnik and Selberg's conjecture about sums of Kloosterman sums}, in \emph{Algebra, Arithmetic, and Geometry: In Honor of Yu. I. Manin}, Vol. II, Progress in Mathematics 270, Birkh\"auser, 2009, 619--635. \url{https://web.math.princeton.edu/sarnak/LinnikSelbergApr07.pdf}.
+\end{thebibliography}
+\end{document}
